@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XCUIElementTypeApplication elementType="2" identifier="" label="" title="Webex" enabled="false" selected="false" x="0" y="0" width="0" height="0">
+    <XCUIElementTypeWindow elementType="4" identifier="main_window" label="" title="Webex" enabled="false" selected="false" x="0" y="33" width="1728" height="1002">
+        <XCUIElementTypeMenuButton elementType="16" identifier="WSelfAvatar" value="Status: Active" label="" title="Profile and settings" enabled="true" selected="false" x="74" y="43" width="36" height="32"></XCUIElementTypeMenuButton>
+        <XCUIElementTypeButton elementType="9" identifier="_NS:29" label="" title="Set a status" enabled="true" selected="false" x="117" y="44" width="103" height="30"></XCUIElementTypeButton>
+        <XCUIElementTypeButton elementType="9" identifier="_NS:21" label="Navigation history, Go back" title="" enabled="true" selected="false" x="647" y="44" width="30" height="30"></XCUIElementTypeButton>
+        <XCUIElementTypeButton elementType="9" identifier="_NS:34" label="Navigation history, Go forward" title="" enabled="false" selected="false" x="679" y="44" width="30" height="30"></XCUIElementTypeButton>
+        <XCUIElementTypeSearchField elementType="45" identifier="WTGlobalSearchTextField" value="" label="" title="" placeholderValue="Search, meet, and call" enabled="true" selected="false" x="719" y="44" width="362" height="30"></XCUIElementTypeSearchField>
+        <XCUIElementTypeMenuButton elementType="16" identifier="WTGlobalPlusButton" label="Start a conversation, call or meet" title="" enabled="true" selected="false" x="1087" y="44" width="30" height="30"></XCUIElementTypeMenuButton>
+        <XCUIElementTypeButton elementType="9" identifier="_NS:76" label="" title="Connect to a device" enabled="true" selected="false" x="1497" y="44" width="180" height="30"></XCUIElementTypeButton>
+        <XCUIElementTypeButton elementType="9" identifier="_NS:86" label="Open the Cisco AI Assistant panel (⌃I)" title="" enabled="true" selected="false" x="1683" y="44" width="30" height="30"></XCUIElementTypeButton>
+        <XCUIElementTypeSplitGroup elementType="64" identifier="_NS:66" label="" title="" enabled="false" selected="false" x="0" y="85" width="1728" height="950">
+            <XCUIElementTypeGroup elementType="3" identifier="WTLhsHubMenu" label="" title="" enabled="false" selected="false" x="0" y="85" width="216" height="950">
+                <XCUIElementTypeTab elementType="80" identifier="WTMessagingHubButton" value="1" label="" title="Messaging, 1 of 7" enabled="true" selected="true" x="11" y="92" width="194" height="42"></XCUIElementTypeTab>
+                <XCUIElementTypeTab elementType="80" identifier="WTMeetingHubButton" value="0" label="" title="Meetings, 2 of 7" enabled="true" selected="false" x="11" y="134" width="194" height="42"></XCUIElementTypeTab>
+                <XCUIElementTypeTab elementType="80" identifier="WTCallHubButton" value="0" label="" title="Calling, 3 of 7" enabled="true" selected="false" x="11" y="176" width="194" height="42"></XCUIElementTypeTab>
+                <XCUIElementTypeTab elementType="80" identifier="WTWhiteboardHubButton" value="0" label="" title="Whiteboards, 4 of 7" enabled="true" selected="false" x="11" y="229" width="194" height="42"></XCUIElementTypeTab>
+                <XCUIElementTypeTab elementType="80" identifier="WTTeamsDashboardHubButton" value="0" label="" title="Teams, 5 of 7" enabled="true" selected="false" x="11" y="271" width="194" height="42"></XCUIElementTypeTab>
+                <XCUIElementTypeTab elementType="80" identifier="Vidcast" value="0" label="" title="Vidcast, 6 of 7" enabled="true" selected="false" x="11" y="313" width="194" height="42"></XCUIElementTypeTab>
+                <XCUIElementTypeTab elementType="80" identifier="WTMoreTabsButton" value="0" label="" title="More, has pop-up, 7 of 7" enabled="true" selected="false" x="11" y="355" width="194" height="42"></XCUIElementTypeTab>
+                <XCUIElementTypeTab elementType="80" identifier="settings" value="0" label="" title="Settings" enabled="true" selected="false" x="11" y="944" width="194" height="42"></XCUIElementTypeTab>
+                <XCUIElementTypeTab elementType="80" identifier="WTMainHelpButton" value="0" label="" title="Help, has pop-up" enabled="true" selected="false" x="11" y="986" width="194" height="42"></XCUIElementTypeTab>
+                <XCUIElementTypeTab elementType="80" identifier="WTAppsHubButton" value="0" label="" title="Upgrade" enabled="true" selected="false" x="11" y="902" width="194" height="42"></XCUIElementTypeTab>
+            </XCUIElementTypeGroup>
+            <XCUIElementTypeSplitter elementType="65" identifier="" value="216" label="" title="" enabled="false" selected="false" x="216" y="85" width="0" height="950"></XCUIElementTypeSplitter>
+            <XCUIElementTypeSplitGroup elementType="64" identifier="integratedSessionSplitView" label="" title="" enabled="false" selected="false" x="216" y="85" width="1512" height="950">
+                <XCUIElementTypeGroup elementType="3" identifier="_NS:17" label="" title="" enabled="false" selected="false" x="216" y="85" width="360" height="950">
+                    <XCUIElementTypeStaticText elementType="48" identifier="_NS:13" value="Messaging" label="" title="" enabled="true" selected="false" x="231" y="100" width="262" height="26"></XCUIElementTypeStaticText>
+                    <XCUIElementTypeButton elementType="9" identifier="_NS:32" label="" title="" enabled="true" selected="false" x="535" y="98" width="30" height="30"></XCUIElementTypeButton>
+                    <XCUIElementTypeButton elementType="9" identifier="_NS:25" label="Filter by" title="" enabled="true" selected="false" x="503" y="98" width="30" height="30"></XCUIElementTypeButton>
+                    <XCUIElementTypeTabGroup elementType="23" identifier="_NS:11" label="" title="" enabled="false" selected="false" x="232" y="133" width="332" height="28">
+                        <XCUIElementTypeTabGroup elementType="23" identifier="" label="" title="" enabled="false" selected="false" x="232" y="133" width="332" height="28">
+                            <XCUIElementTypeTab elementType="80" identifier="" value="0" label="All" title="All" enabled="true" selected="false" x="231" y="132" width="42" height="30"></XCUIElementTypeTab>
+                            <XCUIElementTypeTab elementType="80" identifier="" value="0" label="Direct messages" title="Direct" enabled="true" selected="false" x="279" y="132" width="65" height="30"></XCUIElementTypeTab>
+                            <XCUIElementTypeTab elementType="80" identifier="" value="1" label="Spaces" title="Spaces" enabled="true" selected="true" x="350" y="132" width="74" height="30"></XCUIElementTypeTab>
+                        </XCUIElementTypeTabGroup>
+                        <XCUIElementTypeGroup elementType="3" identifier="" label="" title="" enabled="false" selected="false" x="232" y="161" width="332" height="0"></XCUIElementTypeGroup>
+                    </XCUIElementTypeTabGroup>
+                    <XCUIElementTypeScrollView elementType="46" identifier="_NS:319" label="" title="" enabled="false" selected="false" x="224" y="165" width="352" height="870">
+                        <XCUIElementTypeTable elementType="26" identifier="spaces_list" label="Spaces list" title="" enabled="true" selected="false" x="223" y="164" width="354" height="1970">
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="165" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="Send Msg Space, Your message was not sent" title="" enabled="true" selected="false" x="224" y="165" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="Send Msg Space, Your message was not sent" title="" enabled="false" selected="false" x="224" y="165" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="Send Msg Space" title="" enabled="true" selected="false" x="236" y="173" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="Send Msg Space" label="" title="" enabled="true" selected="false" x="279" y="178" width="125" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="213" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="MacOS-MCP Automation Space, You have a draft message" title="" enabled="true" selected="false" x="224" y="213" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="MacOS-MCP Automation Space, You have a draft message" title="" enabled="false" selected="false" x="224" y="213" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="MacOS-MCP Automation Space" title="" enabled="true" selected="false" x="236" y="221" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="MacOS-MCP Automation Space" label="" title="" enabled="true" selected="false" x="279" y="226" width="234" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="261" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="Upload File Space" title="" enabled="true" selected="false" x="224" y="261" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="Upload File Space" title="" enabled="false" selected="false" x="224" y="261" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="Upload File Space" title="" enabled="true" selected="false" x="236" y="269" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="Upload File Space" label="" title="" enabled="true" selected="false" x="279" y="274" width="133" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="309" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="General, Send Msg Team" title="" enabled="true" selected="false" x="224" y="309" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="General, Send Msg Team" title="" enabled="false" selected="false" x="224" y="309" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="General" title="" enabled="true" selected="false" x="236" y="317" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="General" label="" title="" enabled="true" selected="false" x="279" y="314" width="59" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="Send Msg Team" label="" title="" enabled="true" selected="false" x="279" y="333" width="106" height="19"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeButton elementType="9" identifier="" label="More" title="" enabled="true" selected="false" x="539" y="320" width="26" height="26"></XCUIElementTypeButton>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="357" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="General, Download Files Team" title="" enabled="true" selected="false" x="224" y="357" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="General, Download Files Team" title="" enabled="false" selected="false" x="224" y="357" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="General" title="" enabled="true" selected="false" x="236" y="365" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="General" label="" title="" enabled="true" selected="false" x="279" y="362" width="59" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="Download Files Team" label="" title="" enabled="true" selected="false" x="279" y="381" width="139" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="405" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="Download File Space, Your message was not sent" title="" enabled="true" selected="false" x="224" y="405" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="Download File Space, Your message was not sent" title="" enabled="false" selected="false" x="224" y="405" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="Download File Space" title="" enabled="true" selected="false" x="236" y="413" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="Download File Space" label="" title="" enabled="true" selected="false" x="279" y="418" width="153" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="453" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="General, Upload File Team" title="" enabled="true" selected="false" x="224" y="453" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="General, Upload File Team" title="" enabled="false" selected="false" x="224" y="453" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="General" title="" enabled="true" selected="false" x="236" y="461" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="General" label="" title="" enabled="true" selected="false" x="279" y="458" width="59" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="Upload File Team" label="" title="" enabled="true" selected="false" x="279" y="477" width="113" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="501" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="Test-space-112423423" title="" enabled="true" selected="false" x="224" y="501" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="Test-space-112423423" title="" enabled="false" selected="false" x="224" y="501" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="Test-space-112423423" title="" enabled="true" selected="false" x="236" y="509" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="Test-space-112423423" label="" title="" enabled="true" selected="false" x="279" y="514" width="172" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="549" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="new_space_1" title="" enabled="true" selected="false" x="224" y="549" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="new_space_1" title="" enabled="false" selected="false" x="224" y="549" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="new_space_1" title="" enabled="true" selected="false" x="236" y="557" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="new_space_1" label="" title="" enabled="true" selected="false" x="279" y="562" width="97" height="22"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeButton elementType="9" identifier="" label="More" title="" enabled="true" selected="false" x="539" y="560" width="26" height="26"></XCUIElementTypeButton>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="597" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="General, TEST_TEAM_1" title="" enabled="true" selected="false" x="224" y="597" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="General, TEST_TEAM_1" title="" enabled="false" selected="false" x="224" y="597" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="General" title="" enabled="true" selected="false" x="236" y="605" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="General" label="" title="" enabled="true" selected="false" x="279" y="602" width="59" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="TEST_TEAM_1" label="" title="" enabled="true" selected="false" x="279" y="621" width="94" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="645" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="TEST_SPACE_11" title="" enabled="true" selected="false" x="224" y="645" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="TEST_SPACE_11" title="" enabled="false" selected="false" x="224" y="645" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="TEST_SPACE_11" title="" enabled="true" selected="false" x="236" y="653" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="TEST_SPACE_11" label="" title="" enabled="true" selected="false" x="279" y="658" width="120" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="693" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="TEST_SPACE_TEAM_!, TEST_TEAM_1" title="" enabled="true" selected="false" x="224" y="693" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="TEST_SPACE_TEAM_!, TEST_TEAM_1" title="" enabled="false" selected="false" x="224" y="693" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="TEST_SPACE_TEAM_!" title="" enabled="true" selected="false" x="236" y="701" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="TEST_SPACE_TEAM_!" label="" title="" enabled="true" selected="false" x="279" y="698" width="164" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="TEST_TEAM_1" label="" title="" enabled="true" selected="false" x="279" y="717" width="94" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="true" x="224" y="741" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="MacOS-MCP Automation Space" title="" enabled="true" selected="true" x="224" y="741" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="MacOS-MCP Automation Space" title="" enabled="false" selected="false" x="224" y="741" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="MacOS-MCP Automation Space" title="" enabled="true" selected="false" x="236" y="749" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="MacOS-MCP Automation Space" label="" title="" enabled="true" selected="false" x="279" y="754" width="234" height="22"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeButton elementType="9" identifier="" label="More" title="" enabled="true" selected="false" x="539" y="752" width="26" height="26"></XCUIElementTypeButton>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="789" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="Space1" title="" enabled="true" selected="false" x="224" y="789" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="Space1" title="" enabled="false" selected="false" x="224" y="789" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="Space1" title="" enabled="true" selected="false" x="236" y="797" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="Space1" label="" title="" enabled="true" selected="false" x="279" y="802" width="55" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="837" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="General, TeamGAMMA\D" title="" enabled="true" selected="false" x="224" y="837" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="General, TeamGAMMA\D" title="" enabled="false" selected="false" x="224" y="837" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="General" title="" enabled="true" selected="false" x="236" y="845" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="General" label="" title="" enabled="true" selected="false" x="279" y="842" width="59" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="TeamGAMMA\D" label="" title="" enabled="true" selected="false" x="279" y="861" width="104" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="885" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="sspace233, testsssssss" title="" enabled="true" selected="false" x="224" y="885" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="sspace233, testsssssss" title="" enabled="false" selected="false" x="224" y="885" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="sspace233" title="" enabled="true" selected="false" x="236" y="893" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="sspace233" label="" title="" enabled="true" selected="false" x="279" y="890" width="83" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="testsssssss" label="" title="" enabled="true" selected="false" x="279" y="909" width="77" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="933" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="General, testsssssss" title="" enabled="true" selected="false" x="224" y="933" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="General, testsssssss" title="" enabled="false" selected="false" x="224" y="933" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="General" title="" enabled="true" selected="false" x="236" y="941" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="General" label="" title="" enabled="true" selected="false" x="279" y="938" width="59" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="testsssssss" label="" title="" enabled="true" selected="false" x="279" y="957" width="77" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="981" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="General, newTeam01" title="" enabled="true" selected="false" x="224" y="981" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="General, newTeam01" title="" enabled="false" selected="false" x="224" y="981" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="General" title="" enabled="true" selected="false" x="236" y="989" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="General" label="" title="" enabled="true" selected="false" x="279" y="986" width="59" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="newTeam01" label="" title="" enabled="true" selected="false" x="279" y="1005" width="78" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1029" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="NewSpace01" title="" enabled="true" selected="false" x="224" y="1029" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="NewSpace01" title="" enabled="false" selected="false" x="224" y="1029" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="NewSpace01" title="" enabled="true" selected="false" x="236" y="1037" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="NewSpace01" label="" title="" enabled="true" selected="false" x="279" y="1042" width="97" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1077" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="1755716008" title="" enabled="true" selected="false" x="224" y="1077" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="1755716008" title="" enabled="false" selected="false" x="224" y="1077" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="1755716008" title="" enabled="true" selected="false" x="236" y="1085" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="1755716008" label="" title="" enabled="true" selected="false" x="279" y="1090" width="93" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1125" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="General, dadasdaasd" title="" enabled="true" selected="false" x="224" y="1125" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="General, dadasdaasd" title="" enabled="false" selected="false" x="224" y="1125" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="General" title="" enabled="true" selected="false" x="236" y="1133" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="General" label="" title="" enabled="true" selected="false" x="279" y="1130" width="59" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="dadasdaasd" label="" title="" enabled="true" selected="false" x="279" y="1149" width="81" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1173" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="General, 1755716381" title="" enabled="true" selected="false" x="224" y="1173" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="General, 1755716381" title="" enabled="false" selected="false" x="224" y="1173" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="General" title="" enabled="true" selected="false" x="236" y="1181" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="General" label="" title="" enabled="true" selected="false" x="279" y="1178" width="59" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="1755716381" label="" title="" enabled="true" selected="false" x="279" y="1197" width="80" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1221" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="dasdas" title="" enabled="true" selected="false" x="224" y="1221" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="dasdas" title="" enabled="false" selected="false" x="224" y="1221" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="dasdas" title="" enabled="true" selected="false" x="236" y="1229" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="dasdas" label="" title="" enabled="true" selected="false" x="279" y="1234" width="55" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1269" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="General, 17551aasdasdas03040" title="" enabled="true" selected="false" x="224" y="1269" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="General, 17551aasdasdas03040" title="" enabled="false" selected="false" x="224" y="1269" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="General" title="" enabled="true" selected="false" x="236" y="1277" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="General" label="" title="" enabled="true" selected="false" x="279" y="1274" width="59" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="17551aasdasdas03040" label="" title="" enabled="true" selected="false" x="279" y="1293" width="152" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1317" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="1755711163" title="" enabled="true" selected="false" x="224" y="1317" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="1755711163" title="" enabled="false" selected="false" x="224" y="1317" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="1755711163" title="" enabled="true" selected="false" x="236" y="1325" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="1755711163" label="" title="" enabled="true" selected="false" x="279" y="1330" width="87" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1365" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="sadasdasd" title="" enabled="true" selected="false" x="224" y="1365" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="sadasdasd" title="" enabled="false" selected="false" x="224" y="1365" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="sadasdasd" title="" enabled="true" selected="false" x="236" y="1373" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="sadasdasd" label="" title="" enabled="true" selected="false" x="279" y="1378" width="81" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1413" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="General, 1755103392" title="" enabled="true" selected="false" x="224" y="1413" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="General, 1755103392" title="" enabled="false" selected="false" x="224" y="1413" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="General" title="" enabled="true" selected="false" x="236" y="1421" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="General" label="" title="" enabled="true" selected="false" x="279" y="1418" width="59" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="1755103392" label="" title="" enabled="true" selected="false" x="279" y="1437" width="83" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1461" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="General, 1755103245" title="" enabled="true" selected="false" x="224" y="1461" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="General, 1755103245" title="" enabled="false" selected="false" x="224" y="1461" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="General" title="" enabled="true" selected="false" x="236" y="1469" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="General" label="" title="" enabled="true" selected="false" x="279" y="1466" width="59" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="1755103245" label="" title="" enabled="true" selected="false" x="279" y="1485" width="83" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1509" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="1755102288" title="" enabled="true" selected="false" x="224" y="1509" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="1755102288" title="" enabled="false" selected="false" x="224" y="1509" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="1755102288" title="" enabled="true" selected="false" x="236" y="1517" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="1755102288" label="" title="" enabled="true" selected="false" x="279" y="1522" width="93" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1557" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="General, 1754932855" title="" enabled="true" selected="false" x="224" y="1557" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="General, 1754932855" title="" enabled="false" selected="false" x="224" y="1557" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="General" title="" enabled="true" selected="false" x="236" y="1565" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="General" label="" title="" enabled="true" selected="false" x="279" y="1562" width="59" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="1754932855" label="" title="" enabled="true" selected="false" x="279" y="1581" width="85" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1605" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="General, 1754932193" title="" enabled="true" selected="false" x="224" y="1605" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="General, 1754932193" title="" enabled="false" selected="false" x="224" y="1605" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="General" title="" enabled="true" selected="false" x="236" y="1613" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="General" label="" title="" enabled="true" selected="false" x="279" y="1610" width="59" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="1754932193" label="" title="" enabled="true" selected="false" x="279" y="1629" width="83" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1653" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="General, 1754930977" title="" enabled="true" selected="false" x="224" y="1653" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="General, 1754930977" title="" enabled="false" selected="false" x="224" y="1653" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="General" title="" enabled="true" selected="false" x="236" y="1661" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="General" label="" title="" enabled="true" selected="false" x="279" y="1658" width="59" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="1754930977" label="" title="" enabled="true" selected="false" x="279" y="1677" width="84" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1701" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="General, 1754930116" title="" enabled="true" selected="false" x="224" y="1701" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="General, 1754930116" title="" enabled="false" selected="false" x="224" y="1701" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="General" title="" enabled="true" selected="false" x="236" y="1709" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="General" label="" title="" enabled="true" selected="false" x="279" y="1706" width="59" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="1754930116" label="" title="" enabled="true" selected="false" x="279" y="1725" width="81" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1749" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="General, 1754926552" title="" enabled="true" selected="false" x="224" y="1749" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="General, 1754926552" title="" enabled="false" selected="false" x="224" y="1749" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="General" title="" enabled="true" selected="false" x="236" y="1757" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="General" label="" title="" enabled="true" selected="false" x="279" y="1754" width="59" height="21"></XCUIElementTypeStaticText>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="1754926552" label="" title="" enabled="true" selected="false" x="279" y="1773" width="85" height="19"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1797" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="NewSpace129" title="" enabled="true" selected="false" x="224" y="1797" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="NewSpace129" title="" enabled="false" selected="false" x="224" y="1797" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="NewSpace129" title="" enabled="true" selected="false" x="236" y="1805" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="NewSpace129" label="" title="" enabled="true" selected="false" x="279" y="1810" width="107" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1845" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="sDdDd" title="" enabled="true" selected="false" x="224" y="1845" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="sDdDd" title="" enabled="false" selected="false" x="224" y="1845" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="sDdDd" title="" enabled="true" selected="false" x="236" y="1853" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="sDdDd" label="" title="" enabled="true" selected="false" x="279" y="1858" width="52" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1893" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="asdasdasdasd" title="" enabled="true" selected="false" x="224" y="1893" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="asdasdasdasd" title="" enabled="false" selected="false" x="224" y="1893" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="asdasdasdasd" title="" enabled="true" selected="false" x="236" y="1901" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="asdasdasdasd" label="" title="" enabled="true" selected="false" x="279" y="1906" width="107" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1941" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="Testiosspace" title="" enabled="true" selected="false" x="224" y="1941" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="Testiosspace" title="" enabled="false" selected="false" x="224" y="1941" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="Testiosspace" title="" enabled="true" selected="false" x="236" y="1949" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="Testiosspace" label="" title="" enabled="true" selected="false" x="279" y="1954" width="97" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="1989" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="asdasdasasdasdas" title="" enabled="true" selected="false" x="224" y="1989" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="asdasdasasdasdas" title="" enabled="false" selected="false" x="224" y="1989" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="asdasdasasdasdas" title="" enabled="true" selected="false" x="236" y="1997" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="asdasdasasdasdas" label="" title="" enabled="true" selected="false" x="279" y="2002" width="140" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="2037" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="Test_127_Space" title="" enabled="true" selected="false" x="224" y="2037" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="Test_127_Space" title="" enabled="false" selected="false" x="224" y="2037" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="Test_127_Space" title="" enabled="true" selected="false" x="236" y="2045" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="Test_127_Space" label="" title="" enabled="true" selected="false" x="279" y="2050" width="117" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="224" y="2085" width="352" height="48">
+                                <XCUIElementTypeCell elementType="75" identifier="" label="test_space_123_edited" title="" enabled="true" selected="false" x="224" y="2085" width="352" height="48">
+                                    <XCUIElementTypeOther elementType="1" identifier="RegularSpaceBrickletCellView" label="test_space_123_edited" title="" enabled="false" selected="false" x="224" y="2085" width="352" height="48">
+                                        <XCUIElementTypeButton elementType="9" identifier="" value="" label="test_space_123_edited" title="" enabled="true" selected="false" x="236" y="2093" width="36" height="32"></XCUIElementTypeButton>
+                                        <XCUIElementTypeStaticText elementType="48" identifier="" value="test_space_123_edited" label="" title="" enabled="true" selected="false" x="279" y="2098" width="170" height="22"></XCUIElementTypeStaticText>
+                                    </XCUIElementTypeOther>
+                                </XCUIElementTypeCell>
+                            </XCUIElementTypeTableRow>
+                            <XCUIElementTypeTableColumn elementType="28" identifier="AutomaticTableColumnIdentifier.0" label="" title="" enabled="false" selected="false" x="224" y="165" width="352" height="1968"></XCUIElementTypeTableColumn>
+                        </XCUIElementTypeTable>
+                        <XCUIElementTypeScrollBar elementType="47" identifier="" value="0" label="" title="" enabled="true" selected="false" x="559" y="164" width="18" height="872">
+                            <XCUIElementTypeValueIndicator elementType="63" identifier="" value="0" label="" title="" enabled="false" selected="false" x="564" y="166" width="12" height="384"></XCUIElementTypeValueIndicator>
+                            <XCUIElementTypeIncrementArrow elementType="59" identifier="" label="" title="" enabled="false" selected="false" x="560" y="165" width="0" height="0"></XCUIElementTypeIncrementArrow>
+                            <XCUIElementTypeDecrementArrow elementType="60" identifier="" label="" title="" enabled="false" selected="false" x="560" y="165" width="0" height="0"></XCUIElementTypeDecrementArrow>
+                            <XCUIElementTypeButton elementType="9" identifier="" label="" title="" enabled="false" selected="false" x="564" y="550" width="12" height="485"></XCUIElementTypeButton>
+                            <XCUIElementTypeButton elementType="9" identifier="" label="" title="" enabled="false" selected="false" x="564" y="165" width="12" height="1"></XCUIElementTypeButton>
+                        </XCUIElementTypeScrollBar>
+                    </XCUIElementTypeScrollView>
+                </XCUIElementTypeGroup>
+                <XCUIElementTypeSplitter elementType="65" identifier="" value="360" label="" title="" enabled="false" selected="false" x="576" y="85" width="4" height="950"></XCUIElementTypeSplitter>
+                <XCUIElementTypeGroup elementType="3" identifier="_NS:37" label="" title="" enabled="false" selected="false" x="580" y="85" width="1148" height="950">
+                    <XCUIElementTypeGroup elementType="3" identifier="WTRoomHeader" label="MacOS-MCP Automation Space" title="" enabled="false" selected="false" x="580" y="85" width="1148" height="109">
+                        <XCUIElementTypeButton elementType="9" identifier="ConversationTitle" value="MacOS-MCP Automation Space" label="" title="" enabled="true" selected="false" x="595" y="101" width="294" height="26"></XCUIElementTypeButton>
+                        <XCUIElementTypeButton elementType="9" identifier="_NS:48" label="" title="" enabled="true" selected="false" x="892" y="101" width="26" height="26"></XCUIElementTypeButton>
+                        <XCUIElementTypeButton elementType="9" identifier="spaceHeader_schedule_button" label="Schedule a meeting" title="" enabled="true" selected="false" x="1610" y="101" width="30" height="31"></XCUIElementTypeButton>
+                        <XCUIElementTypeButton elementType="9" identifier="" label="Meet" title="Meet" enabled="true" selected="false" x="1646" y="101" width="57" height="31"></XCUIElementTypeButton>
+                        <XCUIElementTypeTabGroup elementType="23" identifier="_NS:11" label="" title="" enabled="false" selected="false" x="596" y="155" width="1026" height="38">
+                            <XCUIElementTypeTabGroup elementType="23" identifier="" label="" title="" enabled="false" selected="false" x="596" y="155" width="1026" height="28">
+                                <XCUIElementTypeTab elementType="80" identifier="" value="1" label="Messages" title="Messages" enabled="true" selected="true" x="595" y="154" width="93" height="30"></XCUIElementTypeTab>
+                                <XCUIElementTypeTab elementType="80" identifier="" value="0" label="People (2), unselected" title="People (2)" enabled="true" selected="false" x="694" y="154" width="95" height="30"></XCUIElementTypeTab>
+                                <XCUIElementTypeTab elementType="80" identifier="" value="0" label="Content, unselected" title="Content" enabled="true" selected="false" x="795" y="154" width="79" height="30"></XCUIElementTypeTab>
+                                <XCUIElementTypeTab elementType="80" identifier="" value="0" label="Meetings, unselected" title="Meetings" enabled="true" selected="false" x="880" y="154" width="87" height="30"></XCUIElementTypeTab>
+                                <XCUIElementTypeTab elementType="80" identifier="" value="0" label="Apps, unselected" title="Apps" enabled="true" selected="false" x="973" y="154" width="87" height="30"></XCUIElementTypeTab>
+                            </XCUIElementTypeTabGroup>
+                            <XCUIElementTypeGroup elementType="3" identifier="" label="" title="" enabled="false" selected="false" x="596" y="183" width="1026" height="10"></XCUIElementTypeGroup>
+                        </XCUIElementTypeTabGroup>
+                        <XCUIElementTypeButton elementType="9" identifier="_NS:194" label="Pinned messages" title="" enabled="true" selected="false" x="1629" y="161" width="26" height="26"></XCUIElementTypeButton>
+                        <XCUIElementTypeButton elementType="9" identifier="_NS:197" label="Search in space" title="" enabled="true" selected="false" x="1657" y="161" width="26" height="26"></XCUIElementTypeButton>
+                        <XCUIElementTypeButton elementType="9" identifier="_NS:200" label="Space settings menu" title="" enabled="true" selected="false" x="1685" y="161" width="26" height="26"></XCUIElementTypeButton>
+                    </XCUIElementTypeGroup>
+                    <XCUIElementTypeGroup elementType="3" identifier="_NS:11" label="" title="" enabled="false" selected="false" x="580" y="194" width="1148" height="841">
+                        <XCUIElementTypeSplitGroup elementType="64" identifier="_NS:160" label="" title="" enabled="false" selected="false" x="580" y="194" width="1148" height="841">
+                            <XCUIElementTypeScrollView elementType="46" identifier="MessagesView" label="thread conversation history, list" title="" enabled="false" selected="false" x="580" y="194" width="1148" height="749">
+                                <XCUIElementTypeScrollView elementType="46" identifier="_NS:857" label="" title="" enabled="false" selected="false" x="580" y="194" width="1148" height="749">
+                                    <XCUIElementTypeTable elementType="26" identifier="nativeMessageTableView" label="" title="" enabled="true" selected="false" x="579" y="193" width="1150" height="751">
+                                        <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="580" y="194" width="1148" height="360">
+                                            <XCUIElementTypeCell elementType="75" identifier="" label="" title="" enabled="true" selected="false" x="581" y="194" width="1145" height="360">
+                                                <XCUIElementTypeStaticText elementType="48" identifier="_NS:49" value="Let's start chatting 👋" label="" title="" enabled="true" selected="false" x="1018" y="387" width="272" height="32"></XCUIElementTypeStaticText>
+                                                <XCUIElementTypeStaticText elementType="48" identifier="_NS:67" value="Add or invite more people to get things done together. When you're ready, start with a message, meeting or even a fun GIF." label="" title="" enabled="true" selected="false" x="707" y="437" width="894" height="21"></XCUIElementTypeStaticText>
+                                                <XCUIElementTypeStaticText elementType="48" identifier="Learn more about Webex encryption" value="🔒 This conversation is protected by strong encryption using a unique key. Click to learn more." label="" title="" enabled="true" selected="false" x="844" y="464" width="619" height="19"></XCUIElementTypeStaticText>
+                                                <XCUIElementTypeButton elementType="9" identifier="_NS:19" label="" title="Share a file" enabled="true" selected="false" x="965" y="505" width="123" height="30"></XCUIElementTypeButton>
+                                                <XCUIElementTypeButton elementType="9" identifier="_NS:22" label="" title="Send a GIF" enabled="true" selected="false" x="1093" y="505" width="120" height="30"></XCUIElementTypeButton>
+                                                <XCUIElementTypeButton elementType="9" identifier="_NS:28" label="" title="Add people" enabled="true" selected="false" x="1218" y="505" width="124" height="30"></XCUIElementTypeButton>
+                                            </XCUIElementTypeCell>
+                                        </XCUIElementTypeTableRow>
+                                        <XCUIElementTypeTableRow elementType="27" identifier="" label="" title="" enabled="false" selected="false" x="580" y="554" width="1148" height="110">
+                                            <XCUIElementTypeCell elementType="75" identifier="" label="You, 02/10/25, 9:50 PM, Hello, this is an automated message from MacOS-MCP!, MacOS-MCP Automation Space, Press the Enter key to navigate to the action buttons" title="" enabled="true" selected="false" x="581" y="554" width="1145" height="110">
+                                                <XCUIElementTypeImage elementType="43" identifier="_NS:92" value="Status: Active" label="You" title="" enabled="true" selected="false" x="595" y="562" width="36" height="32"></XCUIElementTypeImage>
+                                                <XCUIElementTypeStaticText elementType="48" identifier="_NS:37" value="You" label="" title="" enabled="true" selected="false" x="642" y="561" width="23" height="17"></XCUIElementTypeStaticText>
+                                                <XCUIElementTypeStaticText elementType="48" identifier="_NS:62" value="02/10/25, 9:50 PM" label="" title="" enabled="true" selected="false" x="671" y="561" width="105" height="17"></XCUIElementTypeStaticText>
+                                                <XCUIElementTypeScrollView elementType="46" identifier="_NS:127" label="" title="" enabled="false" selected="false" x="639" y="585" width="1057" height="20">
+                                                    <XCUIElementTypeTextView elementType="52" identifier="_NS:131" value="Hello, this is an automated message from MacOS-MCP!" label="" title="" enabled="false" selected="false" x="639" y="585" width="1058" height="20"></XCUIElementTypeTextView>
+                                                </XCUIElementTypeScrollView>
+                                            </XCUIElementTypeCell>
+                                        </XCUIElementTypeTableRow>
+                                        <XCUIElementTypeTableColumn elementType="28" identifier="AutomaticTableColumnIdentifier.0" label="" title="" enabled="false" selected="false" x="580" y="194" width="1148" height="749"></XCUIElementTypeTableColumn>
+                                    </XCUIElementTypeTable>
+                                </XCUIElementTypeScrollView>
+                            </XCUIElementTypeScrollView>
+                            <XCUIElementTypeSplitter elementType="65" identifier="" value="749" label="" title="" enabled="false" selected="false" x="580" y="943" width="1148" height="3"></XCUIElementTypeSplitter>
+                            <XCUIElementTypeOther elementType="1" identifier="Room Actions" label="" title="" enabled="false" selected="false" x="594" y="955" width="1118" height="32">
+                                <XCUIElementTypeButton elementType="9" identifier="" label="Attachment" title="" enabled="true" selected="false" x="593" y="958" width="26" height="26"></XCUIElementTypeButton>
+                                <XCUIElementTypeButton elementType="9" identifier="" label="Screen capture" title="" enabled="true" selected="false" x="621" y="958" width="26" height="26"></XCUIElementTypeButton>
+                                <XCUIElementTypeButton elementType="9" identifier="" label="Format text" title="" enabled="true" selected="false" x="649" y="958" width="26" height="26"></XCUIElementTypeButton>
+                                <XCUIElementTypeButton elementType="9" identifier="" label="Emoji and symbols" title="" enabled="true" selected="false" x="677" y="958" width="26" height="26"></XCUIElementTypeButton>
+                                <XCUIElementTypeButton elementType="9" identifier="" label="GIFs" title="" enabled="true" selected="false" x="705" y="958" width="26" height="26"></XCUIElementTypeButton>
+                                <XCUIElementTypeButton elementType="9" identifier="" label="Bitmoji stickers" title="" enabled="true" selected="false" x="733" y="958" width="26" height="26"></XCUIElementTypeButton>
+                                <XCUIElementTypeButton elementType="9" identifier="" label="@mentions" title="" enabled="true" selected="false" x="761" y="958" width="26" height="26"></XCUIElementTypeButton>
+                                <XCUIElementTypeButton elementType="9" identifier="" label="My Personal Room invite" title="" enabled="true" selected="false" x="789" y="958" width="26" height="26"></XCUIElementTypeButton>
+                                <XCUIElementTypeButton elementType="9" identifier="" label="Record a vidcast video" title="" enabled="true" selected="false" x="817" y="958" width="26" height="26"></XCUIElementTypeButton>
+                                <XCUIElementTypeStaticText elementType="48" identifier="" value="Shift + Enter for a new line" label="" title="" enabled="true" selected="false" x="1390" y="962" width="152" height="18"></XCUIElementTypeStaticText>
+                                <XCUIElementTypeOther elementType="1" identifier="" label="" title="External participant" enabled="true" selected="false" x="1548" y="958" width="165" height="26"></XCUIElementTypeOther>
+                            </XCUIElementTypeOther>
+                            <XCUIElementTypeScrollView elementType="46" identifier="_NS:32" label="" title="" enabled="false" selected="false" x="580" y="987" width="1148" height="0">
+                                <XCUIElementTypeCollectionView elementType="32" identifier="_NS:11" label="" title="" enabled="true" selected="false" x="580" y="987" width="1148" height="376"></XCUIElementTypeCollectionView>
+                                <XCUIElementTypeScrollBar elementType="47" identifier="_NS:40" value="0" label="" title="" enabled="true" selected="false" x="1711" y="986" width="18" height="2">
+                                    <XCUIElementTypeValueIndicator elementType="63" identifier="" value="0" label="" title="" enabled="false" selected="false" x="1716" y="988" width="12" height="26"></XCUIElementTypeValueIndicator>
+                                    <XCUIElementTypeIncrementArrow elementType="59" identifier="" label="" title="" enabled="false" selected="false" x="1712" y="987" width="0" height="0"></XCUIElementTypeIncrementArrow>
+                                    <XCUIElementTypeDecrementArrow elementType="60" identifier="" label="" title="" enabled="false" selected="false" x="1712" y="987" width="0" height="0"></XCUIElementTypeDecrementArrow>
+                                    <XCUIElementTypeButton elementType="9" identifier="" label="" title="" enabled="false" selected="false" x="1716" y="987" width="12" height="27"></XCUIElementTypeButton>
+                                    <XCUIElementTypeButton elementType="9" identifier="" label="" title="" enabled="false" selected="false" x="1716" y="987" width="12" height="1"></XCUIElementTypeButton>
+                                </XCUIElementTypeScrollBar>
+                            </XCUIElementTypeScrollView>
+                            <XCUIElementTypeScrollView elementType="46" identifier="Spark Text View" label="" title="" enabled="false" selected="false" x="592" y="998" width="1054" height="35">
+                                <XCUIElementTypeTextView elementType="52" identifier="ConversationInputTextView" value="" label="Write a message to MacOS-MCP Automation Space, Shift + Enter for a new line" title="" enabled="false" selected="false" x="592" y="998" width="1054" height="35"></XCUIElementTypeTextView>
+                            </XCUIElementTypeScrollView>
+                            <XCUIElementTypeButton elementType="9" identifier="" label="Send message" title="" enabled="false" selected="false" x="1654" y="990" width="27" height="26"></XCUIElementTypeButton>
+                            <XCUIElementTypeButton elementType="9" identifier="" label="Send later" title="" enabled="false" selected="false" x="1687" y="990" width="27" height="26"></XCUIElementTypeButton>
+                        </XCUIElementTypeSplitGroup>
+                    </XCUIElementTypeGroup>
+                </XCUIElementTypeGroup>
+            </XCUIElementTypeSplitGroup>
+        </XCUIElementTypeSplitGroup>
+        <XCUIElementTypeButton elementType="9" identifier="_XCUI:CloseWindow" label="" title="" enabled="true" selected="false" x="11" y="48" width="12" height="14"></XCUIElementTypeButton>
+        <XCUIElementTypeButton elementType="9" identifier="_XCUI:FullScreenWindow" label="" title="" enabled="true" selected="false" x="51" y="48" width="12" height="14">
+            <XCUIElementTypeGroup elementType="3" identifier="" label="" title="" enabled="false" selected="false" x="50" y="47" width="14" height="16">
+                <XCUIElementTypeGroup elementType="3" identifier="" label="" title="" enabled="false" selected="false" x="50" y="47" width="14" height="16"></XCUIElementTypeGroup>
+            </XCUIElementTypeGroup>
+        </XCUIElementTypeButton>
+        <XCUIElementTypeButton elementType="9" identifier="_XCUI:MinimizeWindow" label="" title="" enabled="true" selected="false" x="31" y="48" width="12" height="14"></XCUIElementTypeButton>
+    </XCUIElementTypeWindow>
+    <XCUIElementTypeMenuBar elementType="55" identifier="_NS:348" label="" title="" enabled="true" selected="false" x="0" y="0" width="1728" height="33">
+        <XCUIElementTypeMenuBarItem elementType="56" identifier="" label="" title="Apple" enabled="true" selected="false" x="10" y="0" width="34" height="33">
+            <XCUIElementTypeMenu elementType="53" identifier="" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                <XCUIElementTypeMenuItem elementType="54" identifier="_aboutThisMacRequested:" label="" title="About This Mac" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_systemInformationRequested:" label="" title="System Information" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_systemSettingsRequested:" label="" title="System Settings…" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_appStoreRequested:" label="" title="App Store…, 1 update" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_recentsRequested:" label="" title="Recent Items" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                    <XCUIElementTypeMenu elementType="53" identifier="" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                        <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="Applications" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Antigravity" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “Antigravity” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “Finder” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Google Chrome" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “Google Chrome” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Microsoft Edge" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “Microsoft Edge” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Postman" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “Postman” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="PyCharm" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “PyCharm” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="QuickTime Player" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “QuickTime Player” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="TRAE" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “TRAE” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Webex" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “Webex” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="zoom.us" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “zoom.us” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="Documents" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="dlp" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “dlp” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="file_server" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “file_server” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="linkedin_job_automation" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “linkedin_job_automation” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="macos-mcp" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “macos-mcp” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="mcp" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “mcp” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="MCP Servers" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “MCP Servers” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="solotest" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “solotest” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="temp" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “temp” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="TestRailMCP" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “TestRailMCP” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Windows 11 64-bit Arm" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_recentItemRequested:" label="" title="Show “Windows 11 64-bit Arm” in Finder" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="Servers" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_clearRecentItemsRequested:" label="" title="Clear Menu" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                    </XCUIElementTypeMenu>
+                </XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_forceQuitPanelRequested:" label="" title="Force Quit…" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_forceQuitRequested:" label="" title="Force Quit Webex" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_sleepRequested:" label="" title="Sleep" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_restartRequested:" label="" title="Restart…" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_restartNowRequested:" label="" title="Restart" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_shutDownRequested:" label="" title="Shut Down…" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_shutDownNowRequested:" label="" title="Shut Down" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_lockScreenRequested:" label="" title="Lock Screen" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_logOutRequested:" label="" title="Log Out Rahul Suthar…" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_logOutNowRequested:" label="" title="Log Out Rahul Suthar" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+            </XCUIElementTypeMenu>
+        </XCUIElementTypeMenuBarItem>
+        <XCUIElementTypeMenuBarItem elementType="56" identifier="_NS:353" label="" title="Webex" enabled="true" selected="false" x="44" y="0" width="64" height="33">
+            <XCUIElementTypeMenu elementType="53" identifier="_NS:358" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                <XCUIElementTypeMenuItem elementType="54" identifier="AboutAppMenuItem" label="" title="About Webex" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NS:362" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="preferences_menu_item" label="" title="Settings…" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NS:363" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NS:364" label="" title="Services" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                    <XCUIElementTypeMenu elementType="53" identifier="_NS:368" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_processRequest:" label="" title="Activity Monitor" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_processRequest:" label="" title="Allocations &amp; Leaks" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_processRequest:" label="" title="File Activity" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_processRequest:" label="" title="System Trace" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_processRequest:" label="" title="Time Profile Active Application" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_processRequest:" label="" title="Time Profile App Under Mouse" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_processRequest:" label="" title="Time Profile Entire System" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_processRequest:" label="" title="Toggle Instruments Recording" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_configureServicesMenu:" label="" title="Services Settings…" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                    </XCUIElementTypeMenu>
+                </XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NS:373" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="HideAppMenuItem" label="" title="Hide Webex" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="HideOthersMenuItem" label="" title="Hide others" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NS:112" label="" title="Show all" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NS:374" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="sign_out" label="" title="Sign out" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="quit_teams" label="" title="Quit Webex" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+            </XCUIElementTypeMenu>
+        </XCUIElementTypeMenuBarItem>
+        <XCUIElementTypeMenuBarItem elementType="56" identifier="_NS:376" label="" title="File" enabled="true" selected="false" x="108" y="0" width="42" height="33">
+            <XCUIElementTypeMenu elementType="53" identifier="_NS:380" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                <XCUIElementTypeMenuItem elementType="54" identifier="CloseMenuItem" label="" title="Close the window" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="closeAll:" label="" title="Close All" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="ShowMenuItem" label="" title="Maximise the window" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NS:384" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="SearchMenuItem" label="" title="Search" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuSearchInConversation" label="" title="Search in conversation" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuToggleAIAssistant" label="" title="Open or close the Cisco AI Assistant" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowMessages" label="" title="Go to messaging" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowTeams" label="" title="Go to teams" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowCalls" label="" title="Go to calling" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowWhiteboardHub" label="" title="Go to Whiteboards" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowPersonalInsights" label="" title="Go to Personal insights" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowMeetings" label="" title="Go to meetings" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowContextMenu" label="" title="Open context menu" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuSendAMessage" label="" title="Send a message" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuCreateSpace" label="" title="Create a space" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowShortcuts" label="" title="Open keyboard shortcut search" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+            </XCUIElementTypeMenu>
+        </XCUIElementTypeMenuBarItem>
+        <XCUIElementTypeMenuBarItem elementType="56" identifier="_NS:385" label="" title="Edit" enabled="true" selected="false" x="150" y="0" width="44" height="33">
+            <XCUIElementTypeMenu elementType="53" identifier="_NS:389" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                <XCUIElementTypeMenuItem elementType="54" identifier="UndoMenuItem" label="" title="Undo" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="RedoMenuItem" label="" title="Redo" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NS:393" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="CutMenuItem" label="" title="Cut" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="CopyMenuItem" label="" title="Copy" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="PasteMenuItem" label="" title="Paste" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="PasteMatchStypeMenuItem" label="" title="Paste and match style" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NS:278" label="" title="Delete" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="SelectAllMenuItem" label="" title="Select all" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NS:394" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NS:395" label="" title="Find" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                    <XCUIElementTypeMenu elementType="53" identifier="_NS:399" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:193" label="" title="Find…" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="FindAndReplaceMenuItem" label="" title="Find and replace..." enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:284" label="" title="Find next" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:220" label="" title="Use selection for find" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:165" label="" title="Jump to selection" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                    </XCUIElementTypeMenu>
+                </XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NS:403" label="" title="Spelling and grammar" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                    <XCUIElementTypeMenu elementType="53" identifier="_NS:407" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:106" label="" title="Show Spelling and Grammar" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:266" label="" title="Check document now" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:412" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:296" label="" title="Check Spelling While Typing" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:272" label="" title="Check grammar with spelling" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:67" label="" title="Correct spelling automatically" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                    </XCUIElementTypeMenu>
+                </XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NS:413" label="" title="Substitutions" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                    <XCUIElementTypeMenu elementType="53" identifier="_NS:417" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:334" label="" title="Show Substitutions" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:421" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:73" label="" title="Smart copy/paste" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:260" label="" title="Smart quotes" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:302" label="" title="Smart dashes" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:232" label="" title="Smart links" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:308" label="" title="Data detectors" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:100" label="" title="Text replacement" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                    </XCUIElementTypeMenu>
+                </XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NS:422" label="" title="Transformations" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                    <XCUIElementTypeMenu elementType="53" identifier="_NS:426" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:321" label="" title="Make upper case" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:238" label="" title="Make lower case" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:171" label="" title="Capitalise" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                    </XCUIElementTypeMenu>
+                </XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NS:430" label="" title="Speech" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                    <XCUIElementTypeMenu elementType="53" identifier="_NS:434" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:205" label="" title="Start speaking" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_NS:138" label="" title="Stop speaking" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                    </XCUIElementTypeMenu>
+                </XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="ToggleMarkdownMenuItem" label="" title="Toggle Markdown" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NSMenuItemAutoFillIdentifier" label="" title="AutoFill" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                    <XCUIElementTypeMenu elementType="53" identifier="" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_handleInsertFromContactsCommand:" label="" title="Contact…" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_handleInsertFromPasswordsCommand:" label="" title="Passwords…" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_handleInsertFromCreditCardsCommand:" label="" title="Credit Card…" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                    </XCUIElementTypeMenu>
+                </XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="startDictation:" label="" title="Start Dictation…" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="orderFrontCharacterPalette:" label="" title="Emoji and symbols" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+            </XCUIElementTypeMenu>
+        </XCUIElementTypeMenuBarItem>
+        <XCUIElementTypeMenuBarItem elementType="56" identifier="_NS:438" label="" title="Format" enabled="true" selected="false" x="194" y="0" width="63" height="33">
+            <XCUIElementTypeMenu elementType="53" identifier="_NS:442" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                <XCUIElementTypeMenuItem elementType="54" identifier="AppFontMenuItem" label="" title="Fonts" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                    <XCUIElementTypeMenu elementType="53" identifier="" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                        <XCUIElementTypeMenuItem elementType="54" identifier="AppBoldMenuItem" label="" title="Bold" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="AppItalicMenuItem" label="" title="Italic" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="AppUnderlineMenuItem" label="" title="Underline" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="AppHeadingOneMenuItem" label="" title="Heading 1" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="AppHeadingTwoMenuItem" label="" title="Heading 2" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="AppHeadingThreeMenuItem" label="" title="Heading 3" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="AppBulletListMenuItem" label="" title="Bulleted list" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="AppNumberListMenuItem" label="" title="Numbered list" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                    </XCUIElementTypeMenu>
+                </XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuAddLink" label="" title="Add link" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+            </XCUIElementTypeMenu>
+        </XCUIElementTypeMenuBarItem>
+        <XCUIElementTypeMenuBarItem elementType="56" identifier="_NS:446" label="" title="View" enabled="true" selected="false" x="257" y="0" width="50" height="33">
+            <XCUIElementTypeMenu elementType="53" identifier="_NS:450" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                <XCUIElementTypeMenuItem elementType="54" identifier="showAll" label="" title="Go to the All Messages list" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="showNotifications" label="" title="Go to Message Notifications list" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="showDrafts" label="" title="Go to the Draft Messages list" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="showUnread" label="" title="Go to the Unread Messages list" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="showPeople" label="" title="Go to the Direct Messages list" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="showMentionsToMe" label="" title="Go to the @Mentions to Me list" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="showMentionsToAll" label="" title="Go to the @Mentions to All list" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="showFlags" label="" title="Go to the Flagged Messages list" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuZoomIn" label="" title="Zoom in" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuZoomOut" label="" title="Zoom out" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuToggleExpandState" label="" title="Expand or collapse navigation menu" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="toggleFullScreen:" label="" title="Enter Full Screen" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+            </XCUIElementTypeMenu>
+        </XCUIElementTypeMenuBarItem>
+        <XCUIElementTypeMenuBarItem elementType="56" identifier="_NS:454" label="" title="History" enabled="true" selected="false" x="307" y="0" width="64" height="33">
+            <XCUIElementTypeMenu elementType="53" identifier="_NS:458" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                <XCUIElementTypeMenuItem elementType="54" identifier="BackHistoryMenuItem" label="" title="Go back in history" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="ForwardHistoryMenuItem" label="" title="Go forward in history" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="historyMenuAction:" label="" title="MacOS-MCP Automation Space" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="historyMenuAction:" label="" title="Messaging" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="historyMenuAction:" label="" title="Meetings" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+            </XCUIElementTypeMenu>
+        </XCUIElementTypeMenuBarItem>
+        <XCUIElementTypeMenuBarItem elementType="56" identifier="_NS:462" label="Messages" title="Messages" enabled="true" selected="false" x="371" y="0" width="81" height="33">
+            <XCUIElementTypeMenu elementType="53" identifier="_NS:466" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuAttachFile" label="" title="Attach a file" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuAddGif" label="" title="Add a gif" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuAddBitmoji" label="" title="Add a Bitmoji sticker" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuInsertPMR" label="" title="Insert PMR" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuScreenCapture" label="" title="Screen capture" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuScreenCaptureWithoutMiniaturize" label="" title="Screen capture without miniaturising" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuCreateWhiteboard" label="" title="Create whiteboard" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowMessages" label="" title="Show message" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowContent" label="" title="Show space content" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowParticipants" label="" title="Show people" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowLinks" label="" title="Show links" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowWhiteboards" label="" title="Show whiteboards" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuToggleFavourite" label="" title="Toggle favourite" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuToggleNotifyAllMessages" label="" title="Toggle notify on all messages" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuLeaveSpace" label="" title="Leave the space" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuAddPeople" label="" title="Add people" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuGoToTeam" label="" title="Go to team" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuViewSettings" label="" title="View space settings" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuPreviousSpace" label="" title="Move up the Spaces list" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuNextSpace" label="" title="Move down the Spaces list" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuCollapseAllSections" label="" title="Collapse all sections" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuExpandAllSections" label="" title="Expand all sections" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+            </XCUIElementTypeMenu>
+        </XCUIElementTypeMenuBarItem>
+        <XCUIElementTypeMenuBarItem elementType="56" identifier="_NS:470" label="Meetings and Calls" title="Meetings and Calls" enabled="true" selected="false" x="452" y="0" width="136" height="33">
+            <XCUIElementTypeMenu elementType="53" identifier="_NS:474" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuStartCall" label="" title="Start call" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuStartVideoCall" label="" title="Start the video call" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuEndCall" label="" title="Leave or end the meeting or call" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuAnswerCall" label="" title="Answer call" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuDeclineCall" label="" title="Decline call" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuHighlightToCall" label="" title="Highlight to call" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuToggleShowFloatingWindow" label="" title="Show or hide the video view while sharing" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuToggleParticipantsWithoutVideo" label="" title="Show or hide participants without video" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuToggleMediaWindowFullScreen" label="" title="Switch to full screen" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="Audio &amp; Video" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                    <XCUIElementTypeMenu elementType="53" identifier="" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuToggleAudioMute" label="" title="Mute or unmute yourself" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuToggleVideoMute" label="" title="Start or stop video on a call" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                    </XCUIElementTypeMenu>
+                </XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="Meeting and call controls" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                    <XCUIElementTypeMenu elementType="53" identifier="" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuTransferCall" label="" title="Transfer call" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuHoldResumeCall" label="" title="Hold/resume call" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowCalls" label="" title="Open dialpad" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuToggleMeetingControls" label="" title="Show or hide meeting controls" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuToggleSelfHand" label="" title="Raise or lower your hand" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuToggleLockMeeting" label="" title="Lock or unlock the meeting" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuAdmitParticipants" label="" title="Admit participants from lobby" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuExpelAttendees" label="" title="Expel attendee" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuToggleClosedCaptions" label="" title="Start or stop closed captions" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuFocusOnClosedCaptions" label="" title="Focus on the closed captions menu" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuToggleMeetingNotifications" label="" title="Switch focus to meeting notification" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                    </XCUIElementTypeMenu>
+                </XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="Host and co-host meeting controls" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                    <XCUIElementTypeMenu elementType="53" identifier="" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuMuteAllParticipants" label="" title="Mute all participants" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuLowerAllHands" label="" title="Lower all participant hands" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                    </XCUIElementTypeMenu>
+                </XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="Sharing content" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                    <XCUIElementTypeMenu elementType="53" identifier="" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuStartShare" label="" title="Share content" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuStopShare" label="" title="Stop sharing" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShareFile" label="" title="Share a File" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuFileSharePreviousPage" label="" title="Go to the previous page" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuFileShareNextPage" label="" title="Go to the next page" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuFileShareToggleThumbnailView" label="" title="Show or hide the thumbnail sidebar" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuToggleRemoteControl" label="" title="Start or stop remote control" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuCleanModeShare" label="" title="Hide or show Webex controls and panels while sharing content" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                    </XCUIElementTypeMenu>
+                </XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="Reactions" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                    <XCUIElementTypeMenu elementType="53" identifier="" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuOpenMeetingReactionsPanel" label="" title="Open the reactions panel in meetings" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuSendMeetingReactions1" label="" title="Thumbs up" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuSendMeetingReactions2" label="" title="Clapping hands" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuSendMeetingReactions3" label="" title="Haha" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuSendMeetingReactions4" label="" title="Celebrate" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="appMenuSendMeetingReactions5" label="" title="Heart" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                    </XCUIElementTypeMenu>
+                </XCUIElementTypeMenuItem>
+            </XCUIElementTypeMenu>
+        </XCUIElementTypeMenuBarItem>
+        <XCUIElementTypeMenuBarItem elementType="56" identifier="_NS:478" label="" title="Window" enabled="true" selected="false" x="588" y="0" width="69" height="33">
+            <XCUIElementTypeMenu elementType="53" identifier="_NS:482" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                <XCUIElementTypeMenuItem elementType="54" identifier="MinimizeMenuItem" label="" title="Minimise the window" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="miniaturizeAll:" label="" title="Minimise All" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="ZoomMenuItem" label="" title="Zoom" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="zoomAll:" label="" title="Zoom All" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_zoomFill:" label="" title="Fill" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_zoomCenter:" label="" title="Centre" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="Move &amp; Resize" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                    <XCUIElementTypeMenu elementType="53" identifier="" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                        <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="Halves" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomLeft:" label="" title="Left" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomRight:" label="" title="Right" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomTop:" label="" title="Top" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomBottom:" label="" title="Bottom" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="Quarters" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomTopLeft:" label="" title="Top Left" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomTopRight:" label="" title="Top Right" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomBottomLeft:" label="" title="Bottom Left" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomBottomRight:" label="" title="Bottom Right" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="Arrange" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomLeftAndRight:" label="" title="Left &amp; Right" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomLeftThreeUp:" label="" title="Left &amp; Quarters" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomRightAndLeft:" label="" title="Right &amp; Left" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomRightThreeUp:" label="" title="Right &amp; Quarters" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomTopAndBottom:" label="" title="Top &amp; Bottom" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomTopThreeUp:" label="" title="Top &amp; Quarters" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomBottomAndTop:" label="" title="Bottom &amp; Top" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomBottomThreeUp:" label="" title="Bottom &amp; Quarters" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomQuarters:" label="" title="Quarters" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_zoomUntile:" label="" title="Return to Previous Size" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                    </XCUIElementTypeMenu>
+                </XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="Full-Screen Tile" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                    <XCUIElementTypeMenu elementType="53" identifier="" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_tileLeft:" label="" title="Left of Screen" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                        <XCUIElementTypeMenuItem elementType="54" identifier="_tileRight:" label="" title="Right of Screen" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                    </XCUIElementTypeMenu>
+                </XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_removeWindowFromStageManagerSet:" label="" title="Remove Window from Set" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NS:486" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="_NS:118" label="" title="Bring all to the front" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="alternateArrangeInFront:" label="" title="Arrange in Front" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="makeKeyAndOrderFront:" label="" title="Webex" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="openFloatsToTop:" label="" title="Floats on top" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+            </XCUIElementTypeMenu>
+        </XCUIElementTypeMenuBarItem>
+        <XCUIElementTypeMenuBarItem elementType="56" identifier="_NS:488" label="" title="Help" enabled="true" selected="false" x="657" y="0" width="48" height="33">
+            <XCUIElementTypeMenu elementType="53" identifier="_NS:492" label="" title="" enabled="true" selected="false" x="0" y="1117" width="0" height="0">
+                <XCUIElementTypeMenuItem elementType="54" identifier="AppHelpMenuItem" label="" title="Webex Help" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuLaunchWebexCommunityPage" label="" title="Ask the Webex Community" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowReportAnIssue" label="" title="Report an issue" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowDiagnostics" label="" title="Open diagnostics" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuCopySpaceDetails" label="" title="Copy space details" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowHealthChecker" label="" title="Health Checker" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="" label="" title="" enabled="false" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+                <XCUIElementTypeMenuItem elementType="54" identifier="appMenuShowWhatsNew" label="" title="Show what's new" enabled="true" selected="false" x="0" y="1117" width="0" height="0"></XCUIElementTypeMenuItem>
+            </XCUIElementTypeMenu>
+        </XCUIElementTypeMenuBarItem>
+    </XCUIElementTypeMenuBar>
+    <XCUIElementTypeTouchBar elementType="81" identifier="" label="" title="" enabled="false" selected="false" x="80" y="30" width="685" height="30">
+        <XCUIElementTypeButton elementType="9" identifier="" label="" title="" enabled="true" selected="false" x="79" y="29" width="62" height="32"></XCUIElementTypeButton>
+        <XCUIElementTypeButton elementType="9" identifier="" label="" title="" enabled="true" selected="false" x="147" y="29" width="62" height="32"></XCUIElementTypeButton>
+        <XCUIElementTypeButton elementType="9" identifier="" label="" title="" enabled="true" selected="false" x="215" y="29" width="62" height="32"></XCUIElementTypeButton>
+        <XCUIElementTypeDisclosureTriangle elementType="13" identifier="" value="1" label="" title="Candidate Bar" enabled="false" selected="false" x="320" y="30" width="15" height="30"></XCUIElementTypeDisclosureTriangle>
+        <XCUIElementTypeButton elementType="9" identifier="" value="0" label="" title="I" enabled="false" selected="false" x="337" y="30" width="142" height="30"></XCUIElementTypeButton>
+        <XCUIElementTypeButton elementType="9" identifier="" value="0" label="" title="Hello" enabled="false" selected="false" x="480" y="30" width="142" height="30"></XCUIElementTypeButton>
+        <XCUIElementTypeButton elementType="9" identifier="" value="0" label="" title="And" enabled="false" selected="false" x="623" y="30" width="142" height="30"></XCUIElementTypeButton>
+    </XCUIElementTypeTouchBar>
+</XCUIElementTypeApplication>

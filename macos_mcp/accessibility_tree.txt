@@ -1,0 +1,561 @@
+- XCUIElementTypeApplication "Webex" [disabled]
+  - XCUIElementTypeWindow "Webex" [disabled]
+    - XCUIElementTypeMenuButton "Profile and settings"
+    - XCUIElementTypeButton "Set a status" [ref=1]
+    - XCUIElementTypeButton "Navigation history, Go back" [ref=2]
+    - XCUIElementTypeButton "Navigation history, Go forward" [ref=3] [disabled]
+    - XCUIElementTypeSearchField "WTGlobalSearchTextField" [ref=4]
+    - XCUIElementTypeMenuButton "Start a conversation, call or meet"
+    - XCUIElementTypeButton "Connect to a device" [ref=5]
+    - XCUIElementTypeButton "Open the Cisco AI Assistant panel (⌃I)" [ref=6]
+    - XCUIElementTypeGroup "WTLhsHubMenu" [disabled]
+      - XCUIElementTypeTab "Messaging, 1 of 7" [selected]
+      - XCUIElementTypeTab "Meetings, 2 of 7"
+      - XCUIElementTypeTab "Calling, 3 of 7"
+      - XCUIElementTypeTab "Whiteboards, 4 of 7"
+      - XCUIElementTypeTab "Teams, 5 of 7"
+      - XCUIElementTypeTab "Vidcast, 6 of 7"
+      - XCUIElementTypeTab "More, has pop-up, 7 of 7"
+      - XCUIElementTypeTab "Settings"
+      - XCUIElementTypeTab "Help, has pop-up"
+      - XCUIElementTypeTab "Upgrade"
+    - XCUIElementTypeSplitter "216" [disabled]
+    - XCUIElementTypeSplitGroup "integratedSessionSplitView" [disabled]
+      - XCUIElementTypeGroup [disabled]
+        - XCUIElementTypeStaticText "Messaging"
+        - XCUIElementTypeButton [ref=7]
+        - XCUIElementTypeButton "Filter by" [ref=8]
+        - XCUIElementTypeTab "All"
+        - XCUIElementTypeTab "Direct messages"
+        - XCUIElementTypeTab "Spaces" [selected]
+        - XCUIElementTypeTable "Spaces list"
+          - XCUIElementTypeCell "Send Msg Space, Your message was not sent"
+            - XCUIElementTypeButton "Send Msg Space" [ref=9]
+            - XCUIElementTypeStaticText "Send Msg Space"
+          - XCUIElementTypeCell "MacOS-MCP Automation Space, You have a draft message"
+            - XCUIElementTypeButton "MacOS-MCP Automation Space" [ref=10]
+            - XCUIElementTypeStaticText "MacOS-MCP Automation Space"
+          - XCUIElementTypeCell "Upload File Space"
+            - XCUIElementTypeButton "Upload File Space" [ref=11]
+            - XCUIElementTypeStaticText "Upload File Space"
+          - XCUIElementTypeCell "General, Send Msg Team"
+            - XCUIElementTypeButton "General" [ref=12]
+            - XCUIElementTypeStaticText "General"
+            - XCUIElementTypeStaticText "Send Msg Team"
+            - XCUIElementTypeButton "More" [ref=13]
+          - XCUIElementTypeCell "General, Download Files Team"
+            - XCUIElementTypeButton "General" [ref=14]
+            - XCUIElementTypeStaticText "General"
+            - XCUIElementTypeStaticText "Download Files Team"
+          - XCUIElementTypeCell "Download File Space, Your message was not sent"
+            - XCUIElementTypeButton "Download File Space" [ref=15]
+            - XCUIElementTypeStaticText "Download File Space"
+          - XCUIElementTypeCell "General, Upload File Team"
+            - XCUIElementTypeButton "General" [ref=16]
+            - XCUIElementTypeStaticText "General"
+            - XCUIElementTypeStaticText "Upload File Team"
+          - XCUIElementTypeCell "Test-space-112423423"
+            - XCUIElementTypeButton "Test-space-112423423" [ref=17]
+            - XCUIElementTypeStaticText "Test-space-112423423"
+          - XCUIElementTypeCell "new_space_1"
+            - XCUIElementTypeButton "new_space_1" [ref=18]
+            - XCUIElementTypeStaticText "new_space_1"
+            - XCUIElementTypeButton "More" [ref=19]
+          - XCUIElementTypeCell "General, TEST_TEAM_1"
+            - XCUIElementTypeButton "General" [ref=20]
+            - XCUIElementTypeStaticText "General"
+            - XCUIElementTypeStaticText "TEST_TEAM_1"
+          - XCUIElementTypeCell "TEST_SPACE_11"
+            - XCUIElementTypeButton "TEST_SPACE_11" [ref=21]
+            - XCUIElementTypeStaticText "TEST_SPACE_11"
+          - XCUIElementTypeCell "TEST_SPACE_TEAM_!, TEST_TEAM_1"
+            - XCUIElementTypeButton "TEST_SPACE_TEAM_!" [ref=22]
+            - XCUIElementTypeStaticText "TEST_SPACE_TEAM_!"
+            - XCUIElementTypeStaticText "TEST_TEAM_1"
+          - XCUIElementTypeCell "MacOS-MCP Automation Space" [selected]
+            - XCUIElementTypeButton "MacOS-MCP Automation Space" [ref=23]
+            - XCUIElementTypeStaticText "MacOS-MCP Automation Space"
+            - XCUIElementTypeButton "More" [ref=24]
+          - XCUIElementTypeCell "Space1"
+            - XCUIElementTypeButton "Space1" [ref=25]
+            - XCUIElementTypeStaticText "Space1"
+          - XCUIElementTypeCell "General, TeamGAMMA\D"
+            - XCUIElementTypeButton "General" [ref=26]
+            - XCUIElementTypeStaticText "General"
+            - XCUIElementTypeStaticText "TeamGAMMA\D"
+          - XCUIElementTypeCell "sspace233, testsssssss"
+            - XCUIElementTypeButton "sspace233" [ref=27]
+            - XCUIElementTypeStaticText "sspace233"
+            - XCUIElementTypeStaticText "testsssssss"
+          - XCUIElementTypeCell "General, testsssssss"
+            - XCUIElementTypeButton "General" [ref=28]
+            - XCUIElementTypeStaticText "General"
+            - XCUIElementTypeStaticText "testsssssss"
+          - XCUIElementTypeCell "General, newTeam01"
+            - XCUIElementTypeButton "General" [ref=29]
+            - XCUIElementTypeStaticText "General"
+            - XCUIElementTypeStaticText "newTeam01"
+          - XCUIElementTypeCell "NewSpace01"
+            - XCUIElementTypeButton "NewSpace01" [ref=30]
+            - XCUIElementTypeStaticText "NewSpace01"
+          - XCUIElementTypeCell "1755716008"
+            - XCUIElementTypeButton "1755716008" [ref=31]
+            - XCUIElementTypeStaticText "1755716008"
+          - XCUIElementTypeCell "General, dadasdaasd"
+            - XCUIElementTypeButton "General" [ref=32]
+            - XCUIElementTypeStaticText "General"
+            - XCUIElementTypeStaticText "dadasdaasd"
+          - XCUIElementTypeCell "General, 1755716381"
+            - XCUIElementTypeButton "General" [ref=33]
+            - XCUIElementTypeStaticText "General"
+            - XCUIElementTypeStaticText "1755716381"
+          - XCUIElementTypeCell "dasdas"
+            - XCUIElementTypeButton "dasdas" [ref=34]
+            - XCUIElementTypeStaticText "dasdas"
+          - XCUIElementTypeCell "General, 17551aasdasdas03040"
+            - XCUIElementTypeButton "General" [ref=35]
+            - XCUIElementTypeStaticText "General"
+            - XCUIElementTypeStaticText "17551aasdasdas03040"
+          - XCUIElementTypeCell "1755711163"
+            - XCUIElementTypeButton "1755711163" [ref=36]
+            - XCUIElementTypeStaticText "1755711163"
+          - XCUIElementTypeCell "sadasdasd"
+            - XCUIElementTypeButton "sadasdasd" [ref=37]
+            - XCUIElementTypeStaticText "sadasdasd"
+          - XCUIElementTypeCell "General, 1755103392"
+            - XCUIElementTypeButton "General" [ref=38]
+            - XCUIElementTypeStaticText "General"
+            - XCUIElementTypeStaticText "1755103392"
+          - XCUIElementTypeCell "General, 1755103245"
+            - XCUIElementTypeButton "General" [ref=39]
+            - XCUIElementTypeStaticText "General"
+            - XCUIElementTypeStaticText "1755103245"
+          - XCUIElementTypeCell "1755102288"
+            - XCUIElementTypeButton "1755102288" [ref=40]
+            - XCUIElementTypeStaticText "1755102288"
+          - XCUIElementTypeCell "General, 1754932855"
+            - XCUIElementTypeButton "General" [ref=41]
+            - XCUIElementTypeStaticText "General"
+            - XCUIElementTypeStaticText "1754932855"
+          - XCUIElementTypeCell "General, 1754932193"
+            - XCUIElementTypeButton "General" [ref=42]
+            - XCUIElementTypeStaticText "General"
+            - XCUIElementTypeStaticText "1754932193"
+          - XCUIElementTypeCell "General, 1754930977"
+            - XCUIElementTypeButton "General" [ref=43]
+            - XCUIElementTypeStaticText "General"
+            - XCUIElementTypeStaticText "1754930977"
+          - XCUIElementTypeCell "General, 1754930116"
+            - XCUIElementTypeButton "General" [ref=44]
+            - XCUIElementTypeStaticText "General"
+            - XCUIElementTypeStaticText "1754930116"
+          - XCUIElementTypeCell "General, 1754926552"
+            - XCUIElementTypeButton "General" [ref=45]
+            - XCUIElementTypeStaticText "General"
+            - XCUIElementTypeStaticText "1754926552"
+          - XCUIElementTypeCell "NewSpace129"
+            - XCUIElementTypeButton "NewSpace129" [ref=46]
+            - XCUIElementTypeStaticText "NewSpace129"
+          - XCUIElementTypeCell "sDdDd"
+            - XCUIElementTypeButton "sDdDd" [ref=47]
+            - XCUIElementTypeStaticText "sDdDd"
+          - XCUIElementTypeCell "asdasdasdasd"
+            - XCUIElementTypeButton "asdasdasdasd" [ref=48]
+            - XCUIElementTypeStaticText "asdasdasdasd"
+          - XCUIElementTypeCell "Testiosspace"
+            - XCUIElementTypeButton "Testiosspace" [ref=49]
+            - XCUIElementTypeStaticText "Testiosspace"
+          - XCUIElementTypeCell "asdasdasasdasdas"
+            - XCUIElementTypeButton "asdasdasasdasdas" [ref=50]
+            - XCUIElementTypeStaticText "asdasdasasdasdas"
+          - XCUIElementTypeCell "Test_127_Space"
+            - XCUIElementTypeButton "Test_127_Space" [ref=51]
+            - XCUIElementTypeStaticText "Test_127_Space"
+          - XCUIElementTypeCell "test_space_123_edited"
+            - XCUIElementTypeButton "test_space_123_edited" [ref=52]
+            - XCUIElementTypeStaticText "test_space_123_edited"
+          - XCUIElementTypeTableColumn "AutomaticTableColumnIdentifier.0" [disabled]
+        - XCUIElementTypeScrollBar "0"
+          - XCUIElementTypeValueIndicator "0" [disabled]
+          - XCUIElementTypeButton [ref=53] [disabled]
+          - XCUIElementTypeButton [ref=54] [disabled]
+      - XCUIElementTypeSplitter "360" [disabled]
+      - XCUIElementTypeGroup [disabled]
+        - XCUIElementTypeGroup "MacOS-MCP Automation Space" [disabled]
+          - XCUIElementTypeButton "MacOS-MCP Automation Space" [ref=55]
+          - XCUIElementTypeButton [ref=56]
+          - XCUIElementTypeButton "Schedule a meeting" [ref=57]
+          - XCUIElementTypeButton "Meet" [ref=58]
+          - XCUIElementTypeTab "Messages" [selected]
+          - XCUIElementTypeTab "People (2), unselected"
+          - XCUIElementTypeTab "Content, unselected"
+          - XCUIElementTypeTab "Meetings, unselected"
+          - XCUIElementTypeTab "Apps, unselected"
+          - XCUIElementTypeButton "Pinned messages" [ref=59]
+          - XCUIElementTypeButton "Search in space" [ref=60]
+          - XCUIElementTypeButton "Space settings menu" [ref=61]
+        - XCUIElementTypeScrollView "thread conversation history, list" [disabled]
+          - XCUIElementTypeTable "nativeMessageTableView"
+            - XCUIElementTypeStaticText "Let's start chatting 👋"
+            - XCUIElementTypeStaticText "Add or invite more people to get things done together. When you're ready, start with a message, meeting or even a fun GIF."
+            - XCUIElementTypeStaticText "🔒 This conversation is protected by strong encryption using a unique key. Click to learn more."
+            - XCUIElementTypeButton "Share a file" [ref=62]
+            - XCUIElementTypeButton "Send a GIF" [ref=63]
+            - XCUIElementTypeButton "Add people" [ref=64]
+            - XCUIElementTypeCell "You, 02/10/25, 9:50 PM, Hello, this is an automated message from MacOS-MCP!, MacOS-MCP Automation Space, Press the Enter key to navigate to the action buttons"
+              - XCUIElementTypeImage "You"
+              - XCUIElementTypeStaticText "You"
+              - XCUIElementTypeStaticText "02/10/25, 9:50 PM"
+              - XCUIElementTypeTextView "Hello, this is an automated message from MacOS-MCP!" [ref=65] [disabled]
+            - XCUIElementTypeTableColumn "AutomaticTableColumnIdentifier.0" [disabled]
+        - XCUIElementTypeSplitter "749" [disabled]
+        - XCUIElementTypeButton "Attachment" [ref=66]
+        - XCUIElementTypeButton "Screen capture" [ref=67]
+        - XCUIElementTypeButton "Format text" [ref=68]
+        - XCUIElementTypeButton "Emoji and symbols" [ref=69]
+        - XCUIElementTypeButton "GIFs" [ref=70]
+        - XCUIElementTypeButton "Bitmoji stickers" [ref=71]
+        - XCUIElementTypeButton "@mentions" [ref=72]
+        - XCUIElementTypeButton "My Personal Room invite" [ref=73]
+        - XCUIElementTypeButton "Record a vidcast video" [ref=74]
+        - XCUIElementTypeStaticText "Shift + Enter for a new line"
+        - XCUIElementTypeScrollBar "0"
+          - XCUIElementTypeValueIndicator "0" [disabled]
+          - XCUIElementTypeButton [ref=75] [disabled]
+          - XCUIElementTypeButton [ref=76] [disabled]
+        - XCUIElementTypeScrollView "Spark Text View" [disabled]
+          - XCUIElementTypeTextView "Write a message to MacOS-MCP Automation Space, Shift + Enter for a new line" [ref=77] [disabled]
+        - XCUIElementTypeButton "Send message" [ref=78] [disabled]
+        - XCUIElementTypeButton "Send later" [ref=79] [disabled]
+    - XCUIElementTypeButton [ref=80]
+    - XCUIElementTypeButton [ref=81]
+    - XCUIElementTypeButton [ref=82]
+  - XCUIElementTypeMenuBar
+    - XCUIElementTypeMenuBarItem "Apple"
+      - XCUIElementTypeMenuItem "About This Mac" [ref=83]
+      - XCUIElementTypeMenuItem "System Information" [ref=84]
+      - XCUIElementTypeMenuItem [ref=85] [disabled]
+      - XCUIElementTypeMenuItem "System Settings…" [ref=86]
+      - XCUIElementTypeMenuItem "App Store…, 1 update" [ref=87]
+      - XCUIElementTypeMenuItem [ref=88] [disabled]
+      - XCUIElementTypeMenuItem "Recent Items" [ref=89]
+        - XCUIElementTypeMenuItem "Applications" [ref=90] [disabled]
+        - XCUIElementTypeMenuItem "Antigravity" [ref=91]
+        - XCUIElementTypeMenuItem "Show “Antigravity” in Finder" [ref=92]
+        - XCUIElementTypeMenuItem "Finder" [ref=93]
+        - XCUIElementTypeMenuItem "Show “Finder” in Finder" [ref=94]
+        - XCUIElementTypeMenuItem "Google Chrome" [ref=95]
+        - XCUIElementTypeMenuItem "Show “Google Chrome” in Finder" [ref=96]
+        - XCUIElementTypeMenuItem "Microsoft Edge" [ref=97]
+        - XCUIElementTypeMenuItem "Show “Microsoft Edge” in Finder" [ref=98]
+        - XCUIElementTypeMenuItem "Postman" [ref=99]
+        - XCUIElementTypeMenuItem "Show “Postman” in Finder" [ref=100]
+        - XCUIElementTypeMenuItem "PyCharm" [ref=101]
+        - XCUIElementTypeMenuItem "Show “PyCharm” in Finder" [ref=102]
+        - XCUIElementTypeMenuItem "QuickTime Player" [ref=103]
+        - XCUIElementTypeMenuItem "Show “QuickTime Player” in Finder" [ref=104]
+        - XCUIElementTypeMenuItem "TRAE" [ref=105]
+        - XCUIElementTypeMenuItem "Show “TRAE” in Finder" [ref=106]
+        - XCUIElementTypeMenuItem "Webex" [ref=107]
+        - XCUIElementTypeMenuItem "Show “Webex” in Finder" [ref=108]
+        - XCUIElementTypeMenuItem "zoom.us" [ref=109]
+        - XCUIElementTypeMenuItem "Show “zoom.us” in Finder" [ref=110]
+        - XCUIElementTypeMenuItem [ref=111] [disabled]
+        - XCUIElementTypeMenuItem "Documents" [ref=112] [disabled]
+        - XCUIElementTypeMenuItem "dlp" [ref=113]
+        - XCUIElementTypeMenuItem "Show “dlp” in Finder" [ref=114]
+        - XCUIElementTypeMenuItem "file_server" [ref=115]
+        - XCUIElementTypeMenuItem "Show “file_server” in Finder" [ref=116]
+        - XCUIElementTypeMenuItem "linkedin_job_automation" [ref=117]
+        - XCUIElementTypeMenuItem "Show “linkedin_job_automation” in Finder" [ref=118]
+        - XCUIElementTypeMenuItem "macos-mcp" [ref=119]
+        - XCUIElementTypeMenuItem "Show “macos-mcp” in Finder" [ref=120]
+        - XCUIElementTypeMenuItem "mcp" [ref=121]
+        - XCUIElementTypeMenuItem "Show “mcp” in Finder" [ref=122]
+        - XCUIElementTypeMenuItem "MCP Servers" [ref=123]
+        - XCUIElementTypeMenuItem "Show “MCP Servers” in Finder" [ref=124]
+        - XCUIElementTypeMenuItem "solotest" [ref=125]
+        - XCUIElementTypeMenuItem "Show “solotest” in Finder" [ref=126]
+        - XCUIElementTypeMenuItem "temp" [ref=127]
+        - XCUIElementTypeMenuItem "Show “temp” in Finder" [ref=128]
+        - XCUIElementTypeMenuItem "TestRailMCP" [ref=129]
+        - XCUIElementTypeMenuItem "Show “TestRailMCP” in Finder" [ref=130]
+        - XCUIElementTypeMenuItem "Windows 11 64-bit Arm" [ref=131]
+        - XCUIElementTypeMenuItem "Show “Windows 11 64-bit Arm” in Finder" [ref=132]
+        - XCUIElementTypeMenuItem [ref=133] [disabled]
+        - XCUIElementTypeMenuItem "Servers" [ref=134] [disabled]
+        - XCUIElementTypeMenuItem [ref=135] [disabled]
+        - XCUIElementTypeMenuItem "Clear Menu" [ref=136]
+      - XCUIElementTypeMenuItem [ref=137] [disabled]
+      - XCUIElementTypeMenuItem "Force Quit…" [ref=138]
+      - XCUIElementTypeMenuItem "Force Quit Webex" [ref=139]
+      - XCUIElementTypeMenuItem [ref=140] [disabled]
+      - XCUIElementTypeMenuItem "Sleep" [ref=141]
+      - XCUIElementTypeMenuItem "Restart…" [ref=142]
+      - XCUIElementTypeMenuItem "Restart" [ref=143]
+      - XCUIElementTypeMenuItem "Shut Down…" [ref=144]
+      - XCUIElementTypeMenuItem "Shut Down" [ref=145]
+      - XCUIElementTypeMenuItem [ref=146] [disabled]
+      - XCUIElementTypeMenuItem "Lock Screen" [ref=147]
+      - XCUIElementTypeMenuItem "Log Out Rahul Suthar…" [ref=148]
+      - XCUIElementTypeMenuItem "Log Out Rahul Suthar" [ref=149]
+      - XCUIElementTypeMenuItem [ref=150] [disabled]
+    - XCUIElementTypeMenuBarItem "Webex"
+      - XCUIElementTypeMenuItem "About Webex" [ref=151]
+      - XCUIElementTypeMenuItem [ref=152] [disabled]
+      - XCUIElementTypeMenuItem "Settings…" [ref=153]
+      - XCUIElementTypeMenuItem [ref=154] [disabled]
+      - XCUIElementTypeMenuItem "Services" [ref=155]
+        - XCUIElementTypeMenuItem "Activity Monitor" [ref=156]
+        - XCUIElementTypeMenuItem "Allocations & Leaks" [ref=157]
+        - XCUIElementTypeMenuItem "File Activity" [ref=158]
+        - XCUIElementTypeMenuItem "System Trace" [ref=159]
+        - XCUIElementTypeMenuItem "Time Profile Active Application" [ref=160]
+        - XCUIElementTypeMenuItem "Time Profile App Under Mouse" [ref=161]
+        - XCUIElementTypeMenuItem "Time Profile Entire System" [ref=162]
+        - XCUIElementTypeMenuItem "Toggle Instruments Recording" [ref=163]
+        - XCUIElementTypeMenuItem "Services Settings…" [ref=164]
+      - XCUIElementTypeMenuItem [ref=165] [disabled]
+      - XCUIElementTypeMenuItem "Hide Webex" [ref=166]
+      - XCUIElementTypeMenuItem "Hide others" [ref=167]
+      - XCUIElementTypeMenuItem "Show all" [ref=168] [disabled]
+      - XCUIElementTypeMenuItem [ref=169] [disabled]
+      - XCUIElementTypeMenuItem "Sign out" [ref=170]
+      - XCUIElementTypeMenuItem "Quit Webex" [ref=171]
+    - XCUIElementTypeMenuBarItem "File"
+      - XCUIElementTypeMenuItem "Close the window" [ref=172]
+      - XCUIElementTypeMenuItem "Close All" [ref=173]
+      - XCUIElementTypeMenuItem "Maximise the window" [ref=174]
+      - XCUIElementTypeMenuItem [ref=175] [disabled]
+      - XCUIElementTypeMenuItem "Search" [ref=176]
+      - XCUIElementTypeMenuItem "Search in conversation" [ref=177]
+      - XCUIElementTypeMenuItem [ref=178] [disabled]
+      - XCUIElementTypeMenuItem "Open or close the Cisco AI Assistant" [ref=179]
+      - XCUIElementTypeMenuItem [ref=180] [disabled]
+      - XCUIElementTypeMenuItem [ref=181] [disabled]
+      - XCUIElementTypeMenuItem "Go to messaging" [ref=182]
+      - XCUIElementTypeMenuItem "Go to teams" [ref=183]
+      - XCUIElementTypeMenuItem "Go to calling" [ref=184]
+      - XCUIElementTypeMenuItem "Go to Whiteboards" [ref=185]
+      - XCUIElementTypeMenuItem "Go to Personal insights" [ref=186]
+      - XCUIElementTypeMenuItem "Go to meetings" [ref=187]
+      - XCUIElementTypeMenuItem [ref=188] [disabled]
+      - XCUIElementTypeMenuItem "Open context menu" [ref=189]
+      - XCUIElementTypeMenuItem [ref=190] [disabled]
+      - XCUIElementTypeMenuItem "Send a message" [ref=191]
+      - XCUIElementTypeMenuItem "Create a space" [ref=192]
+      - XCUIElementTypeMenuItem [ref=193] [disabled]
+      - XCUIElementTypeMenuItem "Open keyboard shortcut search" [ref=194]
+    - XCUIElementTypeMenuBarItem "Edit"
+      - XCUIElementTypeMenuItem "Undo" [ref=195]
+      - XCUIElementTypeMenuItem "Redo" [ref=196] [disabled]
+      - XCUIElementTypeMenuItem [ref=197] [disabled]
+      - XCUIElementTypeMenuItem "Cut" [ref=198] [disabled]
+      - XCUIElementTypeMenuItem "Copy" [ref=199] [disabled]
+      - XCUIElementTypeMenuItem "Paste" [ref=200]
+      - XCUIElementTypeMenuItem "Paste and match style" [ref=201]
+      - XCUIElementTypeMenuItem "Delete" [ref=202] [disabled]
+      - XCUIElementTypeMenuItem "Select all" [ref=203]
+      - XCUIElementTypeMenuItem [ref=204] [disabled]
+      - XCUIElementTypeMenuItem "Find" [ref=205]
+        - XCUIElementTypeMenuItem "Find…" [ref=206]
+        - XCUIElementTypeMenuItem "Find and replace..." [ref=207]
+        - XCUIElementTypeMenuItem "Find next" [ref=208]
+        - XCUIElementTypeMenuItem "Use selection for find" [ref=209] [disabled]
+        - XCUIElementTypeMenuItem "Jump to selection" [ref=210]
+      - XCUIElementTypeMenuItem "Spelling and grammar" [ref=211]
+        - XCUIElementTypeMenuItem "Show Spelling and Grammar" [ref=212]
+        - XCUIElementTypeMenuItem "Check document now" [ref=213]
+        - XCUIElementTypeMenuItem [ref=214] [disabled]
+        - XCUIElementTypeMenuItem "Check Spelling While Typing" [ref=215]
+        - XCUIElementTypeMenuItem "Check grammar with spelling" [ref=216]
+        - XCUIElementTypeMenuItem "Correct spelling automatically" [ref=217]
+      - XCUIElementTypeMenuItem "Substitutions" [ref=218]
+        - XCUIElementTypeMenuItem "Show Substitutions" [ref=219]
+        - XCUIElementTypeMenuItem [ref=220] [disabled]
+        - XCUIElementTypeMenuItem "Smart copy/paste" [ref=221]
+        - XCUIElementTypeMenuItem "Smart quotes" [ref=222]
+        - XCUIElementTypeMenuItem "Smart dashes" [ref=223]
+        - XCUIElementTypeMenuItem "Smart links" [ref=224]
+        - XCUIElementTypeMenuItem "Data detectors" [ref=225]
+        - XCUIElementTypeMenuItem "Text replacement" [ref=226]
+      - XCUIElementTypeMenuItem "Transformations" [ref=227]
+        - XCUIElementTypeMenuItem "Make upper case" [ref=228]
+        - XCUIElementTypeMenuItem "Make lower case" [ref=229]
+        - XCUIElementTypeMenuItem "Capitalise" [ref=230]
+      - XCUIElementTypeMenuItem "Speech" [ref=231]
+        - XCUIElementTypeMenuItem "Start speaking" [ref=232] [disabled]
+        - XCUIElementTypeMenuItem "Stop speaking" [ref=233] [disabled]
+      - XCUIElementTypeMenuItem "Toggle Markdown" [ref=234]
+      - XCUIElementTypeMenuItem [ref=235] [disabled]
+      - XCUIElementTypeMenuItem "AutoFill" [ref=236]
+        - XCUIElementTypeMenuItem "Contact…" [ref=237]
+        - XCUIElementTypeMenuItem "Passwords…" [ref=238]
+        - XCUIElementTypeMenuItem "Credit Card…" [ref=239]
+      - XCUIElementTypeMenuItem "Start Dictation…" [ref=240]
+      - XCUIElementTypeMenuItem "Emoji and symbols" [ref=241]
+    - XCUIElementTypeMenuBarItem "Format"
+      - XCUIElementTypeMenuItem "Fonts" [ref=242]
+        - XCUIElementTypeMenuItem "Bold" [ref=243]
+        - XCUIElementTypeMenuItem "Italic" [ref=244]
+        - XCUIElementTypeMenuItem "Underline" [ref=245]
+        - XCUIElementTypeMenuItem [ref=246] [disabled]
+        - XCUIElementTypeMenuItem "Heading 1" [ref=247]
+        - XCUIElementTypeMenuItem "Heading 2" [ref=248]
+        - XCUIElementTypeMenuItem "Heading 3" [ref=249]
+        - XCUIElementTypeMenuItem "Bulleted list" [ref=250]
+        - XCUIElementTypeMenuItem "Numbered list" [ref=251]
+      - XCUIElementTypeMenuItem [ref=252] [disabled]
+      - XCUIElementTypeMenuItem "Add link" [ref=253]
+    - XCUIElementTypeMenuBarItem "View"
+      - XCUIElementTypeMenuItem "Go to the All Messages list" [ref=254]
+      - XCUIElementTypeMenuItem "Go to Message Notifications list" [ref=255]
+      - XCUIElementTypeMenuItem "Go to the Draft Messages list" [ref=256]
+      - XCUIElementTypeMenuItem "Go to the Unread Messages list" [ref=257]
+      - XCUIElementTypeMenuItem "Go to the Direct Messages list" [ref=258]
+      - XCUIElementTypeMenuItem "Go to the @Mentions to Me list" [ref=259]
+      - XCUIElementTypeMenuItem "Go to the @Mentions to All list" [ref=260]
+      - XCUIElementTypeMenuItem "Go to the Flagged Messages list" [ref=261]
+      - XCUIElementTypeMenuItem [ref=262] [disabled]
+      - XCUIElementTypeMenuItem "Zoom in" [ref=263]
+      - XCUIElementTypeMenuItem "Zoom out" [ref=264]
+      - XCUIElementTypeMenuItem [ref=265] [disabled]
+      - XCUIElementTypeMenuItem "Expand or collapse navigation menu" [ref=266]
+      - XCUIElementTypeMenuItem "Enter Full Screen" [ref=267]
+    - XCUIElementTypeMenuBarItem "History"
+      - XCUIElementTypeMenuItem "Go back in history" [ref=268]
+      - XCUIElementTypeMenuItem "Go forward in history" [ref=269] [disabled]
+      - XCUIElementTypeMenuItem [ref=270] [disabled]
+      - XCUIElementTypeMenuItem "MacOS-MCP Automation Space" [ref=271]
+      - XCUIElementTypeMenuItem "Messaging" [ref=272]
+      - XCUIElementTypeMenuItem "Meetings" [ref=273]
+    - XCUIElementTypeMenuBarItem "Messages"
+      - XCUIElementTypeMenuItem "Attach a file" [ref=274]
+      - XCUIElementTypeMenuItem "Add a gif" [ref=275]
+      - XCUIElementTypeMenuItem "Add a Bitmoji sticker" [ref=276]
+      - XCUIElementTypeMenuItem "Insert PMR" [ref=277]
+      - XCUIElementTypeMenuItem "Screen capture" [ref=278]
+      - XCUIElementTypeMenuItem "Screen capture without miniaturising" [ref=279]
+      - XCUIElementTypeMenuItem "Create whiteboard" [ref=280]
+      - XCUIElementTypeMenuItem [ref=281] [disabled]
+      - XCUIElementTypeMenuItem "Show message" [ref=282]
+      - XCUIElementTypeMenuItem "Show space content" [ref=283]
+      - XCUIElementTypeMenuItem "Show people" [ref=284]
+      - XCUIElementTypeMenuItem "Show links" [ref=285]
+      - XCUIElementTypeMenuItem "Show whiteboards" [ref=286]
+      - XCUIElementTypeMenuItem [ref=287] [disabled]
+      - XCUIElementTypeMenuItem "Toggle favourite" [ref=288]
+      - XCUIElementTypeMenuItem "Toggle notify on all messages" [ref=289]
+      - XCUIElementTypeMenuItem "Leave the space" [ref=290]
+      - XCUIElementTypeMenuItem "Add people" [ref=291]
+      - XCUIElementTypeMenuItem "Go to team" [ref=292] [disabled]
+      - XCUIElementTypeMenuItem "View space settings" [ref=293]
+      - XCUIElementTypeMenuItem [ref=294] [disabled]
+      - XCUIElementTypeMenuItem "Move up the Spaces list" [ref=295]
+      - XCUIElementTypeMenuItem "Move down the Spaces list" [ref=296]
+      - XCUIElementTypeMenuItem "Collapse all sections" [ref=297]
+      - XCUIElementTypeMenuItem "Expand all sections" [ref=298]
+    - XCUIElementTypeMenuBarItem "Meetings and Calls"
+      - XCUIElementTypeMenuItem "Start call" [ref=299] [disabled]
+      - XCUIElementTypeMenuItem "Start the video call" [ref=300] [disabled]
+      - XCUIElementTypeMenuItem "Leave or end the meeting or call" [ref=301] [disabled]
+      - XCUIElementTypeMenuItem "Answer call" [ref=302] [disabled]
+      - XCUIElementTypeMenuItem "Decline call" [ref=303] [disabled]
+      - XCUIElementTypeMenuItem "Highlight to call" [ref=304]
+      - XCUIElementTypeMenuItem "Show or hide the video view while sharing" [ref=305] [disabled]
+      - XCUIElementTypeMenuItem "Show or hide participants without video" [ref=306] [disabled]
+      - XCUIElementTypeMenuItem "Switch to full screen" [ref=307] [disabled]
+      - XCUIElementTypeMenuItem "Audio & Video" [ref=308]
+        - XCUIElementTypeMenuItem "Mute or unmute yourself" [ref=309] [disabled]
+        - XCUIElementTypeMenuItem "Start or stop video on a call" [ref=310] [disabled]
+      - XCUIElementTypeMenuItem "Meeting and call controls" [ref=311]
+        - XCUIElementTypeMenuItem "Transfer call" [ref=312] [disabled]
+        - XCUIElementTypeMenuItem "Hold/resume call" [ref=313] [disabled]
+        - XCUIElementTypeMenuItem "Open dialpad" [ref=314]
+        - XCUIElementTypeMenuItem "Show or hide meeting controls" [ref=315] [disabled]
+        - XCUIElementTypeMenuItem "Raise or lower your hand" [ref=316] [disabled]
+        - XCUIElementTypeMenuItem "Lock or unlock the meeting" [ref=317] [disabled]
+        - XCUIElementTypeMenuItem "Admit participants from lobby" [ref=318] [disabled]
+        - XCUIElementTypeMenuItem "Expel attendee" [ref=319] [disabled]
+        - XCUIElementTypeMenuItem "Start or stop closed captions" [ref=320] [disabled]
+        - XCUIElementTypeMenuItem "Focus on the closed captions menu" [ref=321] [disabled]
+        - XCUIElementTypeMenuItem "Switch focus to meeting notification" [ref=322] [disabled]
+      - XCUIElementTypeMenuItem "Host and co-host meeting controls" [ref=323]
+        - XCUIElementTypeMenuItem "Mute all participants" [ref=324] [disabled]
+        - XCUIElementTypeMenuItem "Lower all participant hands" [ref=325] [disabled]
+      - XCUIElementTypeMenuItem "Sharing content" [ref=326]
+        - XCUIElementTypeMenuItem "Share content" [ref=327] [disabled]
+        - XCUIElementTypeMenuItem "Stop sharing" [ref=328] [disabled]
+        - XCUIElementTypeMenuItem "Share a File" [ref=329] [disabled]
+        - XCUIElementTypeMenuItem "Go to the previous page" [ref=330] [disabled]
+        - XCUIElementTypeMenuItem "Go to the next page" [ref=331] [disabled]
+        - XCUIElementTypeMenuItem "Show or hide the thumbnail sidebar" [ref=332] [disabled]
+        - XCUIElementTypeMenuItem "Start or stop remote control" [ref=333] [disabled]
+        - XCUIElementTypeMenuItem "Hide or show Webex controls and panels while sharing content" [ref=334] [disabled]
+      - XCUIElementTypeMenuItem "Reactions" [ref=335]
+        - XCUIElementTypeMenuItem "Open the reactions panel in meetings" [ref=336] [disabled]
+        - XCUIElementTypeMenuItem "Thumbs up" [ref=337] [disabled]
+        - XCUIElementTypeMenuItem "Clapping hands" [ref=338] [disabled]
+        - XCUIElementTypeMenuItem "Haha" [ref=339] [disabled]
+        - XCUIElementTypeMenuItem "Celebrate" [ref=340] [disabled]
+        - XCUIElementTypeMenuItem "Heart" [ref=341] [disabled]
+    - XCUIElementTypeMenuBarItem "Window"
+      - XCUIElementTypeMenuItem "Minimise the window" [ref=342]
+      - XCUIElementTypeMenuItem "Minimise All" [ref=343]
+      - XCUIElementTypeMenuItem "Zoom" [ref=344]
+      - XCUIElementTypeMenuItem "Zoom All" [ref=345]
+      - XCUIElementTypeMenuItem "Fill" [ref=346]
+      - XCUIElementTypeMenuItem "Centre" [ref=347]
+      - XCUIElementTypeMenuItem [ref=348] [disabled]
+      - XCUIElementTypeMenuItem "Move & Resize" [ref=349]
+        - XCUIElementTypeMenuItem "Halves" [ref=350] [disabled]
+        - XCUIElementTypeMenuItem "Left" [ref=351]
+        - XCUIElementTypeMenuItem "Right" [ref=352]
+        - XCUIElementTypeMenuItem "Top" [ref=353]
+        - XCUIElementTypeMenuItem "Bottom" [ref=354]
+        - XCUIElementTypeMenuItem [ref=355] [disabled]
+        - XCUIElementTypeMenuItem "Quarters" [ref=356] [disabled]
+        - XCUIElementTypeMenuItem "Top Left" [ref=357]
+        - XCUIElementTypeMenuItem "Top Right" [ref=358]
+        - XCUIElementTypeMenuItem "Bottom Left" [ref=359]
+        - XCUIElementTypeMenuItem "Bottom Right" [ref=360]
+        - XCUIElementTypeMenuItem [ref=361] [disabled]
+        - XCUIElementTypeMenuItem "Arrange" [ref=362] [disabled]
+        - XCUIElementTypeMenuItem "Left & Right" [ref=363]
+        - XCUIElementTypeMenuItem "Left & Quarters" [ref=364]
+        - XCUIElementTypeMenuItem "Right & Left" [ref=365]
+        - XCUIElementTypeMenuItem "Right & Quarters" [ref=366]
+        - XCUIElementTypeMenuItem "Top & Bottom" [ref=367]
+        - XCUIElementTypeMenuItem "Top & Quarters" [ref=368]
+        - XCUIElementTypeMenuItem "Bottom & Top" [ref=369]
+        - XCUIElementTypeMenuItem "Bottom & Quarters" [ref=370]
+        - XCUIElementTypeMenuItem "Quarters" [ref=371]
+        - XCUIElementTypeMenuItem [ref=372] [disabled]
+        - XCUIElementTypeMenuItem "Return to Previous Size" [ref=373] [disabled]
+      - XCUIElementTypeMenuItem "Full-Screen Tile" [ref=374]
+        - XCUIElementTypeMenuItem "Left of Screen" [ref=375]
+        - XCUIElementTypeMenuItem "Right of Screen" [ref=376]
+      - XCUIElementTypeMenuItem [ref=377] [disabled]
+      - XCUIElementTypeMenuItem "Remove Window from Set" [ref=378] [disabled]
+      - XCUIElementTypeMenuItem [ref=379] [disabled]
+      - XCUIElementTypeMenuItem "Bring all to the front" [ref=380]
+      - XCUIElementTypeMenuItem "Arrange in Front" [ref=381]
+      - XCUIElementTypeMenuItem [ref=382] [disabled]
+      - XCUIElementTypeMenuItem "Webex" [ref=383]
+      - XCUIElementTypeMenuItem "Floats on top" [ref=384] [disabled]
+    - XCUIElementTypeMenuBarItem "Help"
+      - XCUIElementTypeMenuItem "Webex Help" [ref=385]
+      - XCUIElementTypeMenuItem "Ask the Webex Community" [ref=386]
+      - XCUIElementTypeMenuItem "Report an issue" [ref=387]
+      - XCUIElementTypeMenuItem "Open diagnostics" [ref=388]
+      - XCUIElementTypeMenuItem "Copy space details" [ref=389]
+      - XCUIElementTypeMenuItem "Health Checker" [ref=390]
+      - XCUIElementTypeMenuItem [ref=391] [disabled]
+      - XCUIElementTypeMenuItem "Show what's new" [ref=392]
+  - XCUIElementTypeButton [ref=393]
+  - XCUIElementTypeButton [ref=394]
+  - XCUIElementTypeButton [ref=395]
+  - XCUIElementTypeDisclosureTriangle "Candidate Bar" [disabled]
+  - XCUIElementTypeButton "I" [ref=396] [disabled]
+  - XCUIElementTypeButton "Hello" [ref=397] [disabled]
+  - XCUIElementTypeButton "And" [ref=398] [disabled]
